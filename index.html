@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مساري في طيبة</title>
+<meta name="description" content="مخطط دراسي غير رسمي لطلاب جامعة طيبة: اختر تخصصك، علّم موادك، واعرف وش باقي لك ومتى تتخرج.">
+<meta property="og:title" content="مساري في طيبة">
+<meta property="og:description" content="اختر تخصصك، علّم موادك، واعرف وش باقي لك ومتى تتخرج. مشروع طلابي غير رسمي.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2307402c'/%3E%3Cpath d='M50 74C40 64 26 62 16 65V31C26 28 40 30 50 40C60 30 74 28 84 31V65C74 62 60 64 50 74Z' fill='%23ffb765'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Marhey:wght@600;700&family=Readex+Pro:wght@400;500;600&display=swap">
+<style>
+/* خط ثمانية: يظهر فقط إذا كان مثبت على جهاز الزائر، وملفاته غير مستضافة هنا حسب ترخيصه */
+@font-face{font-family:"Thm Sans";font-weight:400 500;src:local("Thmanyahsans12-Regular"),local("Thmanyah Sans Regular"),local("Thmanyah Sans")}
+@font-face{font-family:"Thm Sans";font-weight:600 700;src:local("Thmanyahsans12-Bold"),local("Thmanyah Sans Bold")}
+@font-face{font-family:"Thm Display";font-weight:600 700;src:local("Thmanyahserifdisplay12-Bold"),local("Thmanyah Serif Display Bold"),local("Thmanyahserifdisplay12-Medium")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a0b12);--ink:light-dark(#2b0d1a,#fbeee4);--sky:light-dark(#ffb765,#5a2330);--sky2:light-dark(#ffd79b,#8a3d33);--sand:light-dark(#e98b4e,#35131d);--leaf:light-dark(#0a6b45,#3ecb8d);--onleaf:light-dark(#fff,#06281a);--pan:light-dark(#fff0dc,#2b141d);--line:light-dark(#2b0d1a26,#fbeee42e);--hot:light-dark(#c2183c,#ff8a9d);--mut:light-dark(#6d4a56,#d0b0b4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Thm Sans","Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Thm Display",Marhey,"Thm Sans","Readex Pro",Tahoma,sans-serif;font-weight:700;line-height:1.25;margin:0}
+h2{font-size:clamp(27px,5vw,40px)}h3{font-size:18px;font-weight:600;margin:0 0 8px}p{margin:6px 0 14px;max-width:62ch}
+.w{padding-inline:max(16px,calc((100vw - 1120px)/2))}
+button,select,input{font:inherit;color:inherit;min-height:44px}button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}bdi{unicode-bidi:isolate}
+.scroll{overflow-x:auto;scrollbar-width:thin}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--sky);padding-block:14px 12px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+header h1{font-size:25px}header small{font-size:13px;display:block}
+header button{background:var(--bg);border:2px solid var(--ink);border-radius:12px;padding:6px 14px;font-size:16px;font-weight:500;max-width:100%;text-align:start;line-height:1.35}header button::after{content:" ▾"}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:5px}
+nav a{flex:1 0 auto;text-align:center;color:var(--bg);text-decoration:none;padding:9px 6px;border-radius:10px;font-size:14px;white-space:nowrap}
+nav a[aria-current=page]{background:var(--sky);color:var(--ink);font-weight:600}
+</style>
+<header class="w"><div><h1>مساري في طيبة</h1><small>مشروع طلابي غير رسمي</small></div><button id="plan" aria-haspopup="dialog"></button></header>
+<nav class="w" id="nav" aria-label="الأقسام"></nav>
+<style>
+.had{background:#07402c;color:#fff6e6;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:6px 40px;align-items:center;padding-block:22px 18px}.had[hidden]{display:none}
+.had blockquote{margin:0;font:700 clamp(26px,4.3vw,44px)/1.75 Amiri,"Traditional Arabic",serif;text-wrap:balance}.had cite{display:block;font-style:normal;font-size:15px;color:#ffd08a;margin-top:4px}
+.had svg{display:block;width:100%;max-width:440px;margin-inline:auto;height:auto;overflow:visible}.had [data-r],.had [data-r]:focus{cursor:pointer;outline:none}.had [data-r]:focus-visible .rg{stroke:#fff;stroke-width:4}
+.had text{font:600 13px "Thm Sans","Readex Pro",Tahoma,sans-serif;text-anchor:middle}#rm{margin:4px 0 0;min-height:52px;font-size:15px;text-align:center;max-width:none}#rm a{color:#ffd08a}
+#ray{transform-origin:170px 30px;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:640px){.had{grid-template-columns:minmax(0,1fr);text-align:center;padding-block:16px 10px}.had svg{max-width:330px}}
+</style>
+<section class="had w" id="had" hidden aria-label="حديث طلب العلم وطريقك في الخطة"><blockquote>«مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الجَنَّةِ»<cite>رواه مسلم</cite></blockquote><div><svg id="road" viewBox="0 -12 340 250" role="group" aria-label="طريقك في الخطة، كل محطة مستوى"></svg><p id="rm" aria-live="polite"></p></div></section>
+<main id="m"></main>
+<style>
+.hero{background:linear-gradient(var(--sky),var(--sky2));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:10px 30px;align-items:end;overflow:hidden}.hero svg{overflow:visible}
+.hero .tx{padding-block:26px 84px;position:relative;z-index:1}.hero .num{font-size:clamp(66px,13vw,124px);line-height:1}.hero svg{display:block;width:100%;height:auto;max-height:470px}
+.hero label{font-weight:500;display:block;margin-top:14px}.hero select{display:block;width:100%;max-width:330px;background:var(--bg);border:2px solid var(--ink);border-radius:12px;padding:6px 12px;font-size:16px}
+.st{cursor:pointer}
+.band{padding-block:30px}.sand{background:var(--pan)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.go{background:var(--leaf);color:var(--onleaf);border-radius:12px;padding:8px 20px;font-weight:600}.go.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.cr{list-style:none;margin:14px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.cr li{display:flex;align-items:center;background:var(--pan);border-radius:16px;overflow:hidden}
+.sand .cr li{background:var(--bg)}
+.cr .c{flex:1;text-align:start;padding:11px 16px;line-height:1.4}.cr b{font-weight:600;font-size:17px;display:block}.cr small{font-size:13px;color:var(--mut)}
+.cr .x{padding:8px 16px;align-self:stretch;font-size:14px;font-weight:600;color:var(--hot)}.cr .x.add{color:var(--leaf)}
+input[type=range]{display:block;width:240px;max-width:100%;accent-color:var(--leaf);min-height:34px}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px 26px;margin-top:18px}
+.terms section{border-top:4px solid var(--leaf);padding-top:10px}.terms h3{display:flex;justify-content:space-between}.terms h3 span{font-weight:400;font-size:14px;color:var(--mut)}
+.terms button{display:block;width:100%;text-align:start;padding:7px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.lv{padding-block:18px;border-top:1px solid var(--line);display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px 20px}
+.lv>div:last-child{display:flex;flex-wrap:wrap;gap:8px}
+.tk{border-radius:14px;padding:8px 14px;line-height:1.35;border:2px solid var(--line);text-align:start;display:flex;gap:9px;align-items:center}
+.tk::before{content:"";width:18px;height:18px;border-radius:6px;border:2px solid currentColor;flex:none}
+.tk[aria-pressed=true]{background:var(--leaf);color:var(--onleaf);border-color:var(--leaf)}.tk[aria-pressed=true]::before{content:"✓";background:var(--onleaf);color:var(--leaf);line-height:15px;text-align:center;font-size:15px;font-weight:600}
+.tk.open{border-color:var(--ink)}.tk.lock{color:var(--mut)}
+#q{width:100%;max-width:440px;background:var(--bg);border:2px solid var(--ink);border-radius:12px;padding:8px 14px;font-size:16px}
+.map text{font-family:"Thm Sans","Readex Pro",Tahoma,sans-serif;fill:var(--ink)}.dim{opacity:.16}
+.info{background:var(--pan);border-radius:16px;padding:14px 18px;margin:12px 0}
+.sel{background:var(--bg);border:2px solid var(--ink);border-radius:12px;padding:6px 12px;font-size:16px;max-width:100%}
+.floor{display:flex;align-items:flex-end;gap:26px;height:226px;padding:0 24px 0 150px;border-bottom:12px solid var(--sand);width:max-content;min-width:100%}
+.tile{flex:none;width:46px;height:176px;border-radius:9px;background:var(--leaf);color:var(--onleaf);display:grid;place-items:center;transform-origin:0 100%;transition:transform .45s cubic-bezier(.5,0,.8,.6);overflow:hidden}
+.tile span{writing-mode:vertical-rl;font-size:14px;font-weight:500;white-space:nowrap}.tile.f1{background:var(--hot);color:var(--bg)}.tile.fall{transform:rotate(-52deg)}
+.big{font-size:clamp(25px,4.6vw,40px);margin:20px 0 6px}
+.late{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;max-width:680px}.late>*{padding:9px 0;border-bottom:1px solid var(--line)}
+.gpa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:20px 44px;align-items:start}
+.gr{display:grid;grid-template-columns:minmax(0,1fr) 62px 86px;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);line-height:1.35}
+.gr input,.gr select,.f input{width:100%;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:5px 8px;font-size:16px}
+.f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px;font-size:14px;align-items:end}
+.res{background:var(--leaf);color:var(--onleaf);border-radius:22px;padding:22px}.res .num{font-size:74px;line-height:1.1}
+#cv{width:100%;max-width:430px;border-radius:20px;display:block}
+dialog{border:0;border-radius:24px;background:var(--bg);color:var(--ink);padding:24px;width:min(520px,calc(100vw - 24px));max-height:86vh;overflow:auto}dialog::backdrop{background:#1a0b12b0}
+dialog h2{font-size:28px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.chips button{background:var(--pan);border-radius:22px;padding:7px 15px;line-height:1.35}.chips .y{background:var(--leaf);color:var(--onleaf)}
+#toast{position:fixed;inset:auto 16px 16px;margin:auto;max-width:520px;background:var(--ink);color:var(--bg);border-radius:16px;padding:8px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:9}#toast[hidden]{display:none}#toast button{font-weight:600;color:var(--sky);padding:0 8px;flex:none}
+footer{background:var(--ink);color:var(--bg);padding-block:26px 90px;font-size:14px}footer a{color:inherit}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.hero .tx{padding-block:18px 0}.hero svg{margin-inline:auto;max-width:430px}.lv,.gpa{grid-template-columns:minmax(0,1fr)}}
+
+.hero .go{margin:6px 0 0}
+.sum{position:sticky;top:50px;z-index:4;background:var(--leaf);color:var(--onleaf);display:flex;flex-wrap:wrap;gap:0 22px;padding-block:9px;font-size:15px}.sum b{font-size:18px}
+.lv h3{margin:0}.lv{grid-template-columns:minmax(0,1fr)!important}.lv>.hd{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.lv>.gd{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:8px 28px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;align-items:center;line-height:1.35}.it>button:first-child{text-align:start;line-height:1.35}.it small{display:block;font-size:13px;color:var(--mut)}
+.tg{border:2px solid var(--line);border-radius:11px;padding:4px 10px;font-size:14px}.tg[aria-pressed=true]{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:600}.tg.w2[aria-pressed=true]{background:#ffb765;border-color:#ffb765;color:#2b0d1a}
+.flt{flex-wrap:nowrap;overflow-x:auto;gap:7px;scrollbar-width:none}.flt button{flex:none;border-radius:22px;padding:6px 13px;font-size:15px;background:var(--pan)}.flt [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+.g{margin:22px 0 0;display:flex;align-items:center;gap:10px}.g::before{content:'';width:16px;height:16px;border-radius:50%;background:var(--c)}.g+p{margin:2px 0 0;font-size:15px;color:var(--mut)}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:720px;margin:14px 0}.trio>div{border-top:4px solid var(--c);padding-top:6px;line-height:1.3;font-size:14px}.trio .num{font-size:clamp(30px,8vw,52px)}
+main{background:var(--bg);color:var(--ink);display:flow-root}main.x{min-height:78vh;--mut:var(--ink);--line:color-mix(in srgb,var(--ink) 28%,transparent)}
+.v-ask{color-scheme:light;--bg:#ffd02f;--ink:#17130a;--pan:#fff;--leaf:#1d3fd1;--onleaf:#fff;--hot:#1d3fd1}
+.v-map{color-scheme:light;--bg:#fff;--ink:#16181d;--pan:#eceef2;--leaf:#d6002a;--onleaf:#fff;--hot:#d6002a}
+.v-orbit{color-scheme:dark;--bg:#0b1030;--ink:#eef0ff;--pan:#1a2150;--leaf:#ff9d5c;--onleaf:#1b0d00;--hot:#ff9d5c}
+.v-tower{color-scheme:dark;--bg:#1c2553;--ink:#fff;--pan:#2b3570;--leaf:#ffd977;--onleaf:#2a1c00;--hot:#ffd977}
+.v-gps{color-scheme:light;--bg:#d9ead0;--ink:#14261a;--pan:#fff;--leaf:#1762d6;--onleaf:#fff;--hot:#1762d6}
+.v-board{color-scheme:dark;--bg:#15181b;--ink:#f4f3ec;--pan:#23282d;--leaf:#ffd400;--onleaf:#15181b;--hot:#ffd400}
+.v-plan{color-scheme:light;--bg:#f9c3d2;--ink:#3a0d24;--pan:#fff;--leaf:#a80f49;--onleaf:#fff;--hot:#a80f49}
+.v-threads{color-scheme:dark;--bg:#063c3b;--ink:#f3efe4;--pan:#0d5250;--leaf:#ffc9a3;--onleaf:#06302f;--hot:#ffc9a3}
+.v-quiz{color-scheme:light;--bg:#ff6d1f;--ink:#1d0c00;--pan:#fff4ea;--leaf:#1d0c00;--onleaf:#fff;--hot:#1d0c00}
+.sub{display:flex;gap:6px;overflow-x:auto;padding-block:12px 0;scrollbar-width:none}.sub a{flex:none;color:var(--ink);background:var(--pan);text-decoration:none;border-radius:22px;padding:9px 15px;font-size:14px}.sub a[aria-current]{background:var(--leaf);color:var(--onleaf);font-weight:600}
+.x .band{padding-block:20px 40px}
+.ten{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:16px}.ten a{background:var(--bg);color:var(--ink);text-decoration:none;border-radius:20px;padding:16px;min-height:148px;display:flex;flex-direction:column;justify-content:space-between;line-height:1.4;font-size:14px}.ten b{font:700 25px/1.2 "Thm Display",Marhey,Tahoma,sans-serif;display:block}.v-map.t{box-shadow:inset 0 0 0 2px #16181d}
+.askg{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:22px;align-items:center;margin-top:18px}.askg .c0{background:var(--ink);color:#fff;border-radius:26px;padding:28px 20px;text-align:center}.askg .c0 .num{font-size:clamp(34px,5vw,54px)}
+.bg1{display:block;width:100%;text-align:start;background:var(--pan);border-radius:14px;padding:12px 16px;margin-bottom:8px;font-weight:600;line-height:1.35}.bg1.o{background:var(--leaf);color:var(--onleaf)}.no{border:2px dashed;border-radius:14px;padding:12px 16px}
+.sky{background:linear-gradient(#1c2553,#5a4a86 45%,#e88863 92%);padding-top:24px}.sky>div{max-width:980px;margin:auto}.roof{width:46%;margin:auto;background:#10163a;text-align:center;padding:9px;border-radius:14px 14px 0 0;font:700 19px "Thm Display",Marhey,Tahoma}
+.fl{display:grid;grid-template-columns:38px minmax(0,1fr);background:#10163a;border-bottom:4px solid #070b24}.fl>b{display:grid;place-items:center;color:#aab4ee;font-size:20px}.win{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;padding:8px 4px 8px 10px}.win button{height:68px;border-radius:6px;font-size:12.5px;line-height:1.3;padding:3px;background:#222b5e;color:#b9c1ee;border:2px solid transparent;overflow:hidden}.win .done{background:linear-gradient(#ffe9a8,#ffc94d);color:#2a1c00;font-weight:600}.win .now{background:#7a5a2a;color:#fff;border-color:#ffc94d}.win .open{border-color:#ffd977;color:#fff}
+.stp{display:grid;grid-template-columns:70px minmax(0,1fr);gap:16px;align-items:center}.stp .rd{position:relative;align-self:stretch;min-height:128px}.rd svg{position:absolute;inset:0;width:100%;height:100%}.rd i{position:absolute;top:50%;width:26px;height:26px;margin:-13px;border-radius:50%;border:4px solid #fff}.stp .row{gap:8px;padding-bottom:12px}.sign{background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 14px;font-weight:600;line-height:1.35}.sign.goal{background:var(--leaf);color:#fff;border-color:var(--leaf);font-size:19px}
+.brd{width:100%;border-collapse:separate;border-spacing:0 4px}.brd td{background:var(--pan);padding:9px 10px;line-height:1.35;height:50px}.brd td:first-child{font:700 17px ui-monospace,Menlo,monospace;color:#ffd400;white-space:nowrap}.brd .k{color:#7ff0a4}.brd .z{color:#ffb09c}.brd tr{cursor:pointer}
+.v-plan .terms section{background:#fff;border:0;border-radius:16px;padding:14px;box-shadow:0 6px 0 #e58ba6}.v-plan .terms .hold{outline:2px dashed var(--leaf)}
+.qz{background:var(--pan);border-radius:28px;padding:clamp(20px,4vw,40px);max-width:820px;margin:10px auto}.qz .num{font-size:clamp(25px,5vw,40px);text-align:center;margin-bottom:20px}.ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ops button{background:#1d0c00;color:#fff;border-radius:16px;min-height:76px;padding:8px;font-size:17px;font-weight:600;line-height:1.35}.ops .y{background:#0b7a3b}.ops .n{background:#c21b1b}
+@media(max-width:640px){.askg{grid-template-columns:minmax(0,1fr)}.win{grid-template-columns:repeat(4,minmax(0,1fr))}.lv>.gd{grid-template-columns:minmax(0,1fr)!important}.brd{font-size:14px}.brd td:first-child{font-size:14px}.ten{grid-template-columns:repeat(2,minmax(0,1fr))}.ten a{padding:14px}.ten b{font-size:21px}.sum{gap:0 12px;font-size:13px}.sum b{font-size:16px}}
+
+.pk{list-style:none;margin:0 0 18px;padding:0}.pk button{display:block;width:100%;text-align:start;padding:9px 12px;border-bottom:1px solid var(--line);line-height:1.4}.pk button[aria-current]{background:var(--leaf);color:var(--onleaf);border-radius:12px}.pk small{display:block;font-size:13px;opacity:.8}.pk button:disabled{color:var(--mut);cursor:default}
+#dlg.wide{width:min(680px,calc(100vw - 24px));height:86vh}.pkh{position:sticky;top:-24px;background:var(--bg);padding-block:12px;z-index:1}.pkt{display:flex;justify-content:space-between;align-items:center;gap:10px}.pkt h2{outline:0}.pkh input{width:100%;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;font-size:16px;background:var(--bg)}
+.warn{background:#ffb765;color:#2b0d1a;padding-block:10px;font-size:15px}.warn b{font-weight:600}
+.aq{position:relative;max-width:640px}.aq input{width:100%;background:var(--pan);border:3px solid var(--ink);border-radius:18px;padding:12px 18px;font-size:18px;min-height:58px}
+.hits{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.hits button{background:var(--pan);border-radius:22px;padding:7px 15px;line-height:1.35;font-size:15px}
+.askg p{margin:8px 0}.askg h4{font-size:14px;font-weight:500;margin:14px 0 6px}.yes{display:inline-block;margin-top:12px;border-radius:14px;padding:8px 14px;font-weight:600;line-height:1.4;background:#fff;color:#17130a}.bg1 small{display:block;font-weight:400;font-size:13px;opacity:.85}
+.askg{align-items:start!important}@media(max-width:640px){.askg .c0{order:-1}nav{gap:0}nav a{font-size:13px;padding:9px 4px}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:22px}.facts>div{background:var(--pan);border-radius:18px;padding:14px 18px;line-height:1.45}.facts b{font:700 22px/1.3 "Thm Display",Marhey,Tahoma,sans-serif;display:block}
+</style>
+<dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
+<footer class="w"><p id="src"></p><p>الحساب إرشادي: يفترض إن كل مادة تنفتح كل ترم، وما يعرف الشعب المتاحة ولا التعارض. راجع مرشدك الأكاديمي قبل التسجيل. بياناتك محفوظة في متصفحك فقط.</p></footer>
+<script>
+{
+// level|code|name|hours|prerequisites|rule (h120 = completed hours, last = takes the final term alone, co:X = with or after X)
+const U='https://www.taibahu.edu.sa/sites/default/files/';
+const P={
+me:{n:'الهندسة الميكانيكية',tot:164,url:U+'2025-12/ME%20Program%20Guide.pdf',src:'دليل برنامج الهندسة الميكانيكية 2025-2026',fix:'صححنا شيئين: متطلب العربية 2 مكتوب في الدليل على نفسها فاعتمدنا العربية 1، وساعات النمذجة الهندسية أخذناها من صفحة الخطة (2) لأنها توافق المجموع 164.',r:`1|GS101|العقيدة والعبادة|2
+1|GS111|اللغة العربية 1|2
+1|MATH105|تفاضل وتكامل 1|3
+1|ENG101|إنجليزي 1|4
+1|GE101|الرسم الهندسي|2
+1|PHYS103|فيزياء 1|4
+2|MATH106|تفاضل وتكامل 2|3|MATH105
+2|ENG102|إنجليزي 2|4|ENG101
+2|PHYS104|فيزياء 2|4|PHYS103
+2|GE102|التصميم الهندسي|2
+2|CHEM103|كيمياء 1|4
+3|ENGL103|مهارات الكتابة|3|ENG102
+3|GE201|الاستاتيكا|3|PHYS103
+3|MATH308|معادلات تفاضلية|3|MATH106
+3|ME221|علم المواد|3|CHEM103
+3|ME271|ديناميكا حرارية 1|3|PHYS103,MATH106
+3|ME251|النمذجة الهندسية|2|GE101
+3|ME261|الورشة الميكانيكية|1
+4|GS112|اللغة العربية 2|2|GS111
+4|MATH313|تفاضل وتكامل 3|3|MATH106
+4|ME232|ميكانيكا المواد|3|GE201,ME221
+4|ME242|الديناميكا|3|GE201
+4|ME272|ديناميكا حرارية 2|3|ME271
+4|EE203|أساسيات الدوائر الكهربائية|3|PHYS104,MATH105
+5|ME341|ميكانيكا الآلات|3|ME242
+5|ME351|تصميم ميكانيكي 1|3|ME251,ME232
+5|ME371|ميكانيكا الموائع|3|MATH308,ME242
+5|STAT301|الاحتمالات والإحصاء|3|MATH106
+5|ME331|معمل خواص المواد|1|ME232
+5|ME301|البرمجة وتطبيقات الحاسب|3
+5|GSE1|اختياري جامعة 1|2
+6|ME302|الطرق العددية|3|MATH313,ME301
+6|ME362|عمليات التصنيع|3|ME221
+6|ME342|معمل الآليات والآلات|1|ME341
+6|ME372|معمل الموائع الحرارية 1|1|ME371,ME271
+6|ME344|الأجهزة والقياسات|3|EE203,STAT301
+6|ME352|تصميم ميكانيكي 2|4|ME351
+6|GSE2|اختياري جامعة 2|2
+7|EE403|الأجهزة الكهروميكانيكية|2|EE203
+7|ENGL104|مهارات الاتصال|3|ENGL103
+7|ME471|انتقال الحرارة|3|ME371,ME302
+7|GE207|السلامة وأخلاقيات المهنة|1
+7|GE405|الاقتصاد الهندسي|2
+7|ME461|معمل التصنيع 1|1|ME362,ME261
+7|ME441|ديناميكا النظم والتحكم|4|MATH308,ME242
+7|GSE3|اختياري جامعة 3|2
+8|ENGL214|الكتابة الفنية|3|ENGL104
+8|ME444|الاهتزازات الميكانيكية|3|MATH308,ME341
+8|ME486|ديناميكا الموائع الحسابية|3|ME471,ME372
+8|GS104|القيم والأخلاق الإسلامية|2
+8|ME462|معمل التصنيع 2|1|ME461
+8|ME472|معمل الموائع الحرارية 2|1|ME471,ME372
+8|ME490|مشروع التخرج 1|2|ME341,ME371,ME352|h120
+8|ME1|اختياري برنامج 1|3
+9|GE408|القيادة وريادة الأعمال|2||h120
+9|ME571|أنظمة التكييف والتهوية|3|ME471,ME272
+9|GE407|الإدارة الهندسية|2
+9|ME591|مشروع التخرج 2|3|ME490
+9|FE1|اختياري حر|2
+9|ME2|اختياري برنامج 2|3
+9|ME3|اختياري برنامج 3|3
+10|ME590|التدريب التعاوني|6||h158 last`},
+ee:{n:'الهندسة الكهربائية',tot:157,url:U+'2026-02/EE%20Program%20Guide.pdf',src:'دليل برنامج الهندسة الكهربائية 2025-2026',fix:'مشروعا التخرج والتدريب شرطها في الدليل «طالب سنة أخيرة» بدون رقم، فقدّرناها هنا: 110 ساعات للمشروع و135 للتدريب، والمشروع 2 بعد المشروع 1. وأول صفحات الدليل تذكر 164 ساعة، بينما صفحة الخطة وجمع المواد 157.',r:`1|GE101|الرسم الهندسي|2
+1|GS111|اللغة العربية 1|2
+1|ENG101|إنجليزي 1|4
+1|PHYS103|فيزياء 1|4
+1|GS101|العقيدة والعبادة|2
+1|MATH105|تفاضل وتكامل 1|3
+2|MATH106|تفاضل وتكامل 2|3|MATH105
+2|ENG102|إنجليزي 2|4|ENG101
+2|GS104|القيم والأخلاق الإسلامية|2
+2|PHYS104|فيزياء 2|4|PHYS103
+2|GE102|التصميم الهندسي|2
+3|ENGL103|مهارات الكتابة|3|ENG102
+3|MATH313|تفاضل وتكامل 3|3|MATH106
+3|MATH203|الطرق التحليلية في الهندسة|3|MATH106
+3|EE201|دوائر كهربائية 1|4|PHYS104,MATH106
+3|CHEM103|كيمياء 1|4
+4|GS112|اللغة العربية 2|2|GS111
+4|ENGL104|مهارات الاتصال|3|ENGL103
+4|MATH308|معادلات تفاضلية|3|MATH106
+4|GE405|الاقتصاد الهندسي|2
+4|EE202|دوائر كهربائية 2|4|EE201
+4|EE212|التصميم الرقمي 1|4|PHYS104
+5|EE341|الإشارات والأنظمة|3|EE202
+5|ENGL214|الكتابة الفنية|3|ENGL104
+5|EE321|إلكترونيات 1|4|EE201
+5|EE301|البرمجة للهندسة الكهربائية|3
+5|FE1|اختياري حر|2
+5|GSE1|اختياري جامعة 1|2
+6|EE352|كهرومغناطيسية 1|3|EE202,MATH308
+6|GE407|الإدارة الهندسية|2
+6|STAT304|الطرق الاحتمالية|3|MATH106
+6|EE302|الطرق العددية في الهندسة|4|MATH203
+6|EE362|الآلات الكهربائية 1|4|EE202
+6|GSE2|اختياري جامعة 2|2
+7|EE421|الأجهزة والقياسات|3|EE321
+7|EE423|إلكترونيات 2|4|EE321
+7|EE463|تحليل نظم القوى 1|4|EE362
+7|EE471|نظم الاتصالات 1|4|EE321,EE341
+7|GSE3|اختياري جامعة 3|2
+8|EE402|تطبيقات الذكاء الاصطناعي|4|EE301,EE302
+8|EE432|أنظمة التحكم|4|MATH203,EE341
+8|EE492|مشروع التخرج 1|2||h110
+8|EE1|اختياري برنامج 1|3
+8|EE2|اختياري برنامج 2|3
+9|GE207|السلامة وأخلاقيات المهنة|2
+9|GE408|القيادة وريادة الأعمال|2
+9|EE591|مشروع التخرج 2|3|EE492|h110
+9|EE3|اختياري برنامج 3|3
+9|EE4|اختياري برنامج 4|3
+9|EE5|اختياري برنامج 5|3
+10|EE590|التدريب التعاوني|6||h135 last`},
+is:{n:'نظم المعلومات',tot:150,url:U+'2026-08/dlyl_brnamj_nzm_alm_lwmat_1447_h_eng.pdf',src:'دليل برنامج نظم المعلومات 1447',fix:'',r:`1|GS101|العقيدة والعبادة|2
+1|ENG101|إنجليزي 1|4
+1|MATH105|تفاضل وتكامل 1|3
+1|PHYS103|فيزياء 1|3
+1|CS111|أساسيات البرمجة|4
+2|GS104|القيم والأخلاق الإسلامية|2
+2|CS163|تراكيب متقطعة|3
+2|CS112|برمجة 1|4|CS111
+2|STAT103|مبادئ الاحتمالات والإحصاء|3
+2|ENG102|إنجليزي 2|4|ENG101
+3|ENG103|مهارات الكتابة|3|ENG102
+3|MATH106|مواضيع مختارة في الرياضيات|3|MATH105
+3|MGT201|مبادئ الإدارة|3
+3|CS113|برمجة 2|4|CS112
+3|IS113|أساسيات نظم المعلومات|3
+3|GS111|اللغة العربية 1|2
+4|ENG104|مهارات الاتصال|3|ENG103
+4|IS124|قواعد البيانات 1|4|CS113,CS163
+4|GS112|اللغة العربية 2|2|GS111
+4|CS114|الخوارزميات وتراكيب البيانات|4|CS113
+4|IS144|البنية التحتية لتقنية المعلومات|3|IS113
+4|FE1|اختياري حر|2
+5|COE235|شبكات بيانات الأعمال|3|IS144
+5|IS275|الحوسبة والأخلاق والمجتمع|2
+5|GSE1|اختياري جامعة 1|2
+5|IS215|تطوير تطبيقات الويب 1|4|IS144
+5|IS235|قواعد البيانات 2|4|IS124
+5|IS255|إعداد أنظمة التشغيل|3|IS113,IS144
+6|ENG214|الكتابة الفنية|3|ENG104
+6|IS226|تطوير تطبيقات الويب 2|4|IS124,IS215
+6|IS246|تحليل وتصميم النظم|4|CS113
+6|GSE2|اختياري جامعة 2|2
+6|STAT307|الإحصاء التطبيقي|3|STAT103,MATH106
+7|GSE3|اختياري جامعة 3|2
+7|IS377|الابتكار وريادة الأعمال|2
+7|IS317|مستودعات وتنقيب البيانات|4|STAT307
+7|IS357|إدارة مشاريع نظم المعلومات|3|IS246
+7|IS337|أمن المعلومات|4|COE235,IS255
+8|IS368|هيكلة المؤسسات|3|IS246
+8|IS328|التجارة الإلكترونية|4|IS226
+8|IS1|اختياري برنامج 1|3
+8|IS2|اختياري برنامج 2|3
+8|IS318|مشروع التخرج 1|2|IS235,IS226,IS357
+9|ACC201|مبادئ المحاسبة المالية|3|MGT201
+9|MGT324|ريادة الأعمال والمنشآت الصغيرة|3|MGT201,IS368
+9|IS429|مشروع التخرج 2|3|IS318
+9|IS3|اختياري برنامج 3|3
+10|IS400|التدريب التعاوني|6|IS357|h144 last`},
+old:{n:'الميكانيكية، الخطة القديمة (167)',tot:0,src:'ملخص طلابي غير رسمي للخطة القديمة',fix:'هذي الخطة بدون ساعات لكل مادة، فالحساب فيها بعدد المواد. التدريب الصيفي يحتاج أيضًا 110 ساعات، وما نقدر نحسبها هنا.',r:`1|GS111|العربية 1|
+1|GS151|الحياة الجامعية|
+1|ENG101|إنجليزي 1|
+1|MATH101|مقدمة رياضيات|
+1|CHEM101|مقدمة كيمياء|
+2|GS101|العقيدة|
+2|GS152|الحاسب الآلي|
+2|ENG102|إنجليزي 2||ENG101
+2|BIOL101|مقدمة أحياء|
+2|PHYS101|مقدمة فيزياء|
+3|GS112|العربية 2||GS111
+3|ENG103|مهارات الكتابة||ENG102
+3|MATH203|تفاضل 1||MATH101
+3|CHEM103|كيمياء 1||CHEM101
+3|PHYS103|فيزياء 1||PHYS101
+3|GE101|الرسم الهندسي|
+4|GS102|السيرة النبوية|
+4|GSE1|اختياري جامعة 1|
+4|ENG104|مهارات الاتصال||ENG103
+4|GE102|التصميم الهندسي||ENG103
+4|MATH204|تفاضل 2||MATH203
+4|PHYS104|فيزياء 2||PHYS103
+4|GE104|الورش|
+5|ENG214|الكتابة الفنية||ENG104
+5|MATH313|تفاضل 3||MATH204
+5|ME201|برمجة وحاسب|
+5|ME221|علم المواد||CHEM103
+5|GE201|الاستاتيكا||PHYS103
+5|ME271|حرارية 1||MATH204,PHYS103
+6|MATH308|معادلات تفاضلية||MATH204
+6|EE203|الكهربية||PHYS104
+6|ME234|معمل المواد|||co:ME232
+6|ME232|ميكانيكا المواد||GE201,ME221
+6|ME242|الديناميكا||PHYS103
+6|ME252|نمذجة هندسية||GE101
+6|ME272|حرارية 2||ME271
+7|ME301|التحليل العددي||ME201,MATH308
+7|ME363|معمل التصنيع 1||GE104|co:ME361
+7|ME361|عمليات التصنيع||ME221
+7|ME343|معمل الآليات|||co:ME341
+7|ME341|ميكانيكا الآلات||ME242
+7|ME351|تصميم ميكانيكي 1||ME232,ME252
+7|ME371|ميكانيكا الموائع||MATH308,ME242
+7|ME373|معمل الموائع 1||ME272|co:ME371
+8|GS103|حقوق الإنسان|
+8|STAT301|الإحصاء|
+8|ME344|الأجهزة والقياسات||PHYS104|co:STAT301
+8|ME390|التدريب الصيفي||ENG214|me3
+8|GSE2|اختياري جامعة 2|
+8|ME352|تصميم ميكانيكي 2||ME351
+8|ME372|انتقال الحرارة||ME371
+8|ME374|معمل الموائع 2||ME373|co:ME372
+9|FE1|اختياري حر 1|
+9|EE403|أجهزة كهروميكانيكية||EE203
+9|ME-E1|اختياري قسم 1|
+9|ME-E2|اختياري قسم 2|
+9|ME441|ديناميكا النظم||MATH308,ME242
+9|ME443|معمل التحكم|||co:ME441
+9|ME491|مشروع التخرج 1||ME352,ME341,ME371
+10|GS104|القيم والأخلاق|
+10|FE2|اختياري حر 2|
+10|GE408|القيادة والريادة|
+10|GE405|الاقتصاد الهندسي|
+10|ME-E3|اختياري قسم 3|
+10|ME-E4|اختياري قسم 4|
+10|ME462|معمل التصنيع 2||ME363
+10|ME492|مشروع التخرج 2||ME491`}};
+// every plan in the picker: key|name|college|branch|note. Plans written in P above are ready; the rest come from plans.json (same row format)
+const IX={};`me|الهندسة الميكانيكية|الهندسة|المدينة وينبع|
+chemical-engineering|الهندسة الكيميائية|الهندسة|ينبع|
+old|الميكانيكية، الخطة القديمة (167)|الهندسة||بدون ساعات للمواد
+industrial-engineering|الهندسة الصناعية|الهندسة|المدينة|
+ee|الهندسة الكهربائية|الهندسة|المدينة وينبع|
+architectural-engineering|الهندسة المعمارية|الهندسة|المدينة|
+civil-engineering|الهندسة المدنية|الهندسة|المدينة|متطلباتها ناقصة
+telecommunication-engineering|هندسة الاتصالات|الهندسة|المدينة|من منصة TU الطلابية
+energy-engineering|هندسة الطاقة|الهندسة|المدينة|متطلباتها ناقصة
+cyber-security|الأمن السيبراني|الحاسب|المدينة وينبع|
+cyber-security-0|الأمن السيبراني|الحاسب|ينبع|الخطة السابقة
+artificial-intelligence|الذكاء الاصطناعي|الحاسب|المدينة وينبع|
+artificial-intelligence-1|الذكاء الاصطناعي|الحاسب|المدينة|خطة 2022 السابقة
+data-sciences-and-analytics|علم البيانات وتحليلها|الحاسب|المدينة|
+computer-science-0|علوم الحاسب|الحاسب|المدينة وينبع|
+is|نظم المعلومات|الحاسب|المدينة وينبع|
+information-systems-0|نظم المعلومات|الحاسب|ينبع|الخطة السابقة
+computer-engineering|هندسة الحاسب|الحاسب|المدينة|
+medicine-and-surgery|الطب والجراحة|الطب|المدينة|متطلباتها ممكن ناقصة
+dental-surgery|طب وجراحة الأسنان|طب الأسنان|المدينة|
+doctor-pharmacy-pharm-d|دكتور صيدلة|الصيدلة|المدينة|
+nursing|التمريض|التمريض|المدينة|
+clinical-nutrition|التغذية السريرية|العلوم الطبية التطبيقية|المدينة|
+clinical-nutrition-0|التغذية السريرية|العلوم الطبية التطبيقية|ينبع|متطلباتها ممكن ناقصة
+nursing-0|التمريض|العلوم الطبية التطبيقية|ينبع والعلا|
+diagnostic-radiologic-technology|تقنية الأشعة التشخيصية|العلوم الطبية التطبيقية|المدينة|
+clinical-laboratory-sciences-0|علوم المختبرات السريرية|العلوم الطبية التطبيقية|المدينة وينبع|
+prosthetics-and-orthotics|الأطراف الصناعية والأجهزة المساعدة|التأهيل الطبي|المدينة|
+audiology-and-speech-pathology-track-speech-pathology-and-swallowing|السمع والتخاطب، مسار أمراض التخاطب والبلع|التأهيل الطبي|المدينة|
+audiology-and-speech-pathology-track-hearing-and-balance|السمع والتخاطب، مسار أمراض السمع والتوازن|التأهيل الطبي|المدينة|
+respiratory-therapy|العلاج التنفسي|التأهيل الطبي|المدينة|
+physical-therapy|العلاج الطبيعي|التأهيل الطبي|المدينة|
+occupational-therapy|العلاج الوظيفي|التأهيل الطبي|المدينة|
+biology|الأحياء|العلوم|المدينة وينبع|
+geology|الجيولوجيا|العلوم|المدينة|
+mathematics|الرياضيات|العلوم|المدينة وينبع|
+ibsc-actuarial-science-and-financial-mathematics|العلوم الاكتوارية والرياضيات المالية|العلوم|المدينة|
+physics-0|الفيزياء|العلوم|المدينة وينبع|
+physics-and-technologies-energy|الفيزياء وتقنيات الطاقة|العلوم|المدينة|
+chemistry|الكيمياء|العلوم|المدينة|
+industrial-chemistry|الكيمياء الصناعية|العلوم|ينبع|
+mining-geology|جيولوجيا التعدين|العلوم|المدينة|
+business-administration-major-management|إدارة الأعمال، الإدارة|إدارة الأعمال|المدينة وينبع|
+business-administration-major-marketing|إدارة الأعمال، التسويق|إدارة الأعمال|المدينة|
+business-administration-major-finance|إدارة الأعمال، التمويل|إدارة الأعمال|المدينة|
+business-administration-major-accounting|إدارة الأعمال، المحاسبة|إدارة الأعمال|المدينة وينبع|
+business-administration-major-management-information-systems|إدارة الأعمال، نظم المعلومات الإدارية|إدارة الأعمال|المدينة وينبع|
+human-resources-management|إدارة الموارد البشرية|إدارة الأعمال|ينبع|
+supply-chain-management|إدارة سلسلة الإمدادات|إدارة الأعمال|ينبع|
+law|الحقوق|الحقوق|المدينة|
+archeology-and-museums|الآثار والمتاحف|الآداب والعلوم الإنسانية|المدينة|متطلباتها ممكن ناقصة
+tour-guiding|الإرشاد السياحي|الآداب والعلوم الإنسانية|المدينة|متطلباتها ممكن ناقصة
+digital-media|الإعلام الرقمي|الآداب والعلوم الإنسانية|المدينة|
+exegesis-and-quranic-studies|التفسير وعلوم القرآن|الآداب والعلوم الإنسانية|المدينة|متطلباتها ممكن ناقصة
+islamic-studies|الدراسات الإسلامية|الآداب والعلوم الإنسانية|المدينة|متطلباتها ممكن ناقصة
+modes-reading|القراءات|الآداب والعلوم الإنسانية|المدينة|متطلباتها ممكن ناقصة
+english-language|اللغة الإنجليزية|الآداب والعلوم الإنسانية|المدينة|
+arabic-language|اللغة العربية|الآداب والعلوم الإنسانية|المدينة|
+information-science|علم المعلومات|الآداب والعلوم الإنسانية|المدينة|متطلباتها ممكن ناقصة
+geographic-information-systems|نظم المعلومات الجغرافية|الآداب والعلوم الإنسانية|المدينة|
+graphic-design|التصميم الجرافيكي|التصاميم والفنون|المدينة|
+interior-design|التصميم الداخلي|التصاميم والفنون|المدينة|
+visual-arts|الفنون البصرية|التصاميم والفنون|المدينة|
+fashion-design|تصميم الأزياء|التصاميم والفنون|المدينة|
+sport-science-and-physical-activity|علوم الرياضة والنشاط البدني|التربية|المدينة|
+dip-marketing-badr|دبلوم التسويق الرقمي|الكلية التطبيقية (دبلومات)|بدر||طالبات
+dip-database-mahd|دبلوم إدارة قواعد البيانات|الكلية التطبيقية (دبلومات)|المهد||طالبات
+dip-hr-mahd|دبلوم إدارة الموارد البشرية|الكلية التطبيقية (دبلومات)|المهد|none|طالبات
+dip-secretariat-hanakiyah|دبلوم السكرتارية التنفيذية|الكلية التطبيقية (دبلومات)|الحناكية||طالبات
+dip-events-khaybar|دبلوم إدارة وتنظيم الفعاليات|الكلية التطبيقية (دبلومات)|خيبر|none|طالبات
+dip-tourism-ula|دبلوم إدارة السياحة والضيافة|الكلية التطبيقية (دبلومات)|العلا|none|طالبات`.split('\n').forEach(r=>{const[k,n,col,br,note='',g='']=r.split('|');IX[k]={n,col,br,note,g}});
+// branches in the picker, and the majors the 1448 admission guide opens in Yanbu
+const BR=['المدينة','ينبع','بدر','العلا','المهد','الحناكية','خيبر'],Y48=new Set('nursing-0 me chemical-engineering ee computer-science-0 artificial-intelligence cyber-security industrial-chemistry human-resources-management supply-chain-management business-administration-major-accounting'.split(' '));let pbr='';
+const clean=t=>String(t??'').replace(/[<>&"]/g,'');
+const prep=p=>{if(p.C)return p;
+ p.C=clean(p.r).split('\n').map(r=>{const[l,id,n,h,pre,x='']=r.split('|');return{l:+l,id,n,h:+h||0,pre:pre?pre.split(','):[],co:/co:([\w,-]+)/.exec(x)?.[1].split(',')||[],min:+(/h(\d+)/.exec(x)?.[1]||0),last:/last/.test(x),me3:/me3/.test(x),unk:/unk/.test(x),out:[]}});
+ p.M=Object.fromEntries(p.C.map(c=>[c.id,c]));p.C.forEach(c=>[...c.pre,...c.co].forEach(q=>p.M[q].out.push(c.id)));
+ p.hrs=p.tot>0;p.C.forEach(c=>c.u=p.hrs?c.h:1);p.sum=p.C.reduce((a,c)=>a+c.u,0);
+ p.max=Math.max(...p.C.map(c=>c.l));p.top=Math.max(...Array.from({length:p.max},(_,i)=>p.C.filter(c=>c.l==i+1).reduce((a,c)=>a+c.u,0)));return p};
+let more;const fetchPlans=()=>more??=fetch('plans.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>a.forEach(x=>{if(IX[x.k])P[x.k]??={...x,n:IX[x.k].n}})).catch(e=>{more=null;throw e});
+const LV=['','الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن','التاسع','العاشر','الحادي عشر','الثاني عشر'];const LVS=()=>LV.slice(1,p.max+1);
+const G=[['A+',5],['A',4.75],['B+',4.5],['B',4],['C+',3.5],['C',3],['D+',2.5],['D',2],['F',1]];
+const pl=(n,a,b,p,m)=>n==1?a:n==2?b:n%100>2&&n%100<11?n+' '+p:n+' '+m;
+const mat=n=>pl(n,'مادة وحدة','مادتين','مواد','مادة'),trm=n=>pl(n,'ترم واحد','ترمين','أترام','ترم'),hr=n=>pl(n,'ساعة وحدة','ساعتين','ساعات','ساعة');
+const nz=t=>t.toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\s\u064b-\u0652()-]/g,'');
+const cut=(t,n)=>t.length>n?t.slice(0,n-1).trim()+'…':t;const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const KEY='masar-taibah-1';let S={plan:'me',p:{},name:''};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&IX[o.plan])S=o}catch{}
+const hd=window.claude?.hot?.data;if(hd&&IX[hd.plan])S=hd;
+window.claude?.hot?.snapshot?.(()=>S);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+let p,C,M,s,D,E;
+const upTo=l=>C.filter(c=>c.l<l).map(c=>c.id);
+const load=()=>{p=prep(P[S.plan]);C=p.C;M=p.M;s=S.p[S.plan]??={done:[],now:[],fresh:1,lvl:0,hold:{},pin:{},cap:p.hrs?Math.max(18,p.top):7,sel:'',late:1,g:'4.00',gh:'',t:'4.25',gr:{},hh:{}};if(s.fresh&&!s.now)s.done=[];s.now??=[];s.fill??=[...s.done];s.done=s.done.filter(i=>M[i]);D=new Set(s.done);s.now=s.now.filter(i=>M[i]&&!D.has(i));E=new Set([...s.done,...s.now]);if(!M[s.sel])s.sel=M.MATH106?'MATH106':C.reduce((a,c)=>c.out.length>a.out.length?c:a).id};
+const unit=n=>p.hrs?hr(n):mat(n),nm=i=>M[i].n,sum=a=>[...a].reduce((t,i)=>t+M[i].u,0);
+const me3=d=>[...d].filter(x=>/^ME3/.test(x)&&x!='ME390').length;
+const walk=(i,k,r=new Set)=>{(k=='pre'?[...M[i].pre,...M[i].co]:M[i].out).forEach(x=>{if(!r.has(x)){r.add(x);walk(x,k,r)}});return r};
+const why=(c,d=E)=>{const a=c.pre.filter(x=>!d.has(x)).map(nm);c.co.forEach(x=>{if(!d.has(x)&&why(M[x],d).length)a.push(nm(x))});if(c.min&&sum(d)<c.min)a.push(hr(c.min)+' مخلصة');if(c.me3&&me3(d)<5)a.push('5 مواد ME3');if(c.last&&!c.min&&!c.me3&&d.size<C.length-1&&!a.length)a.push('باقي مواد الخطة');return a};
+const pr=c=>[...c.pre,...c.co];const st=c=>D.has(c.id)?'done':E.has(c.id)?'now':why(c).length?'lock':'open';
+const tails=()=>{const t={},f=i=>t[i]??=1+Math.max(0,...M[i].out.map(f));C.forEach(c=>f(c.id));return t};
+const schedule=(hx={})=>{const hold={...s.hold,...hx};const d=new Set(E),left=new Set(C.filter(c=>!d.has(c.id)).map(c=>c.id)),T=[],t=tails();
+ while(left.size&&T.length<40){const k=T.length+1,now=[];let u=0;
+  const rd=[...left].filter(i=>{const c=M[i];return!c.pre.some(x=>!d.has(x))&&!(c.min&&sum(d)<c.min)&&!(c.me3&&me3(d)<5)&&(hold[i]||0)<k&&!(c.last&&left.size>1)}).sort((a,b)=>(k==1?!!s.pin[b]-!!s.pin[a]:0)||t[b]-t[a]||M[a].l-M[b].l);
+  for(let go=1;go;){go=0;for(const i of rd){const c=M[i];if(!now.includes(i)&&u+c.u<=s.cap&&c.co.every(x=>d.has(x)||now.includes(x))){now.push(i);u+=c.u;go=1}}}
+  now.forEach(i=>{d.add(i);left.delete(i)});T.push(now);if(!now.length&&!Object.values(hold).some(v=>v>=k))break}
+ while(T.length&&!T.at(-1).length)T.pop();return{T,left:[...left]}};
+const FEM={'الأول':'الأولى','الثاني':'الثانية','الثالث':'الثالثة','الرابع':'الرابعة','الخامس':'الخامسة','السادس':'السادسة'};
+// plans that run by year say "year" wherever the page says "term" or "level"
+const say=h=>!p?.yr?h:h.replace(/المستوى (الأول|الثاني|الثالث|الرابع|الخامس|السادس)/g,(_,a)=>'السنة '+FEM[a]).replace(/>(الأول|الثاني|الثالث|الرابع|الخامس|السادس)</g,(_,a)=>'>'+FEM[a]+'<').replace(/(اللي قبل )(الأول|الثاني|الثالث|الرابع|الخامس|السادس)/g,(_,a,b)=>a+FEM[b]).replace(/الترم الجاي/g,'السنة الجاية').replace(/هذا الترم/g,'هذي السنة').replace(/هذي الترم/g,'هذي للسنة').replace(/هذا آخر ترم/g,'هذي آخر سنة').replace(/ترم واحد/g,'سنة وحدة').replace(/ترمين/g,'سنتين').replace(/أترامك/g,'سنواتك').replace(/أترام/g,'سنوات').replace(/الترم/g,'السنة').replace(/بالترم/g,'بالسنة').replace(/ترم/g,'سنة').replace(/المستوى/g,'السنة').replace(/مستويات/g,'سنوات').replace(/مستوى/g,'سنة').replace(/هذي للسنة السنة الجاية/g,'هذي السنة الجاية');
+let undo=null,tt;
+const toast=(t,u,lb='تراجع')=>{undo=u;const e=$('#toast');e.innerHTML=`<span>${say(t)}</span>${u?`<button id="un">${lb}</button>`:''}`;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,4500)};
+const put=(done,now,msg,alt,fl,lv)=>{const b=JSON.stringify(s);if(lv)s.lvl=lv;s.fill=(fl||s.fill).filter(i=>done.includes(i));if(!done.length)s.lvl=0;s.done=[...new Set(done)];s.now=[...new Set(now)];s.fresh=0;s.hold={};s.pin={};draw();
+ toast(msg,()=>{S.p[S.plan]=JSON.parse(b);if(alt){load();alt()}draw()},alt?'لا، بس هذي':'تراجع')};
+// z: done | now | '' ; pulls prerequisites in, or dependants out, unless the student says "only this one"
+const mark=(i,z)=>{const only=()=>{s.fresh=0;s.done=s.done.filter(x=>x!=i);s.now=s.now.filter(x=>x!=i);if(z)s[z].push(i)};
+ if(z){const g=[...walk(i,'pre')].filter(x=>!D.has(x)&&!(z=='now'&&E.has(x))&&!M[i].co.includes(x)),k=[...s.done.filter(x=>x!=i),...g,...(z=='done'?[i]:[])];put(k,[...s.now.filter(x=>x!=i&&!g.includes(x)),...(z=='now'?[i]:[])],`${z=='done'?'خلصت':'تاخذ الحين'} ${nm(i)}${g.length?`، وعلّمنا متطلباتها: ${g.length<4?g.map(nm).join('، '):mat(g.length)}`:''}`,g.length?only:0)}
+ else{const g=[...walk(i,'out')].filter(x=>E.has(x));put(s.done.filter(x=>x!=i&&!g.includes(x)),s.now.filter(x=>x!=i&&!g.includes(x)),`شلنا ${nm(i)}${g.length?` ومعها ${mat(g.length)} تعتمد عليها`:''}`,g.length?only:0)}};
+// quick fill: swaps what the last quick fill added, keeps what the student marked by hand
+const fillTo=l=>{const f=new Set(s.fill),u=upTo(l),k=new Set(s.done.filter(i=>!f.has(i)));[...k,...s.now].forEach(i=>walk(i,'pre').forEach(x=>k.add(x)));s.now.forEach(i=>k.delete(i));const e=[...k].filter(i=>!u.includes(i)).length;put([...u,...k],s.now,`${l>1?`خلصت كل اللي قبل المستوى ${LV[l]}`:'بديت من المستوى الأول'}${e?`، ومعها ${mat(e)} حطيتها بنفسك`:''}`,0,u,l)};
+const eff=()=>{let t=0,u=sum(E);for(let l=1;l<=p.max;l++){t+=sum(C.filter(c=>c.l==l).map(c=>c.id));if(t>u)return l}return p.max};
+const palm=(col,live)=>{const cx=230,cy=212,lv=[...new Set(C.map(c=>c.l))];let fr='';
+ const order=lv.map((l,i)=>({l,a:-.3+i*(Math.PI+.6)/(lv.length-1)})).sort((x,y)=>Math.sin(y.a)-Math.sin(x.a));
+ for(const{l,a}of order){const X=Math.cos(a),Y=Math.sin(a),ax=Math.abs(X),tx=cx+X*192,ty=cy-Y*172+ax*34,qx=cx+X*105,qy=cy-Y*112-ax*62,K=C.filter(c=>c.l==l);let g=`<path d="M${cx} ${cy}Q${qx} ${qy} ${tx} ${ty}" fill="none" stroke="${col.rib}" stroke-width="5" stroke-linecap="round"/>`;
+  K.forEach((c,k)=>{const t=.3+.68*(K.length>1?k/(K.length-1):1),u=1-t,x=u*u*cx+2*u*t*qx+t*t*tx,y=u*u*cy+2*u*t*qy+t*t*ty,dx=2*u*(qx-cx)+2*t*(tx-qx),dy=2*u*(qy-cy)+2*t*(ty-qy),r=Math.atan2(dy,dx)*180/Math.PI,z=st(c);
+   for(const q of[-1,1])g+=`<path ${live?`class="st" data-c="${c.id}"`:''} transform="translate(${x.toFixed(1)} ${y.toFixed(1)})rotate(${(r+q*(k==K.length-1?20:46)).toFixed(1)})" d="M0 0Q14 -9 38 0Q14 9 0 0" fill="${col[z]}" ${z=='open'?`stroke="${col.edge}" stroke-width="1.6"`:''}>${live?`<title>${c.n}</title>`:''}</path>`});fr+=g}
+ let tr='';for(let i=0;i<9;i++)tr+=`<path d="M${211-i*1.6} ${244+i*21}l${19+i*1.6} 10l${19+i*1.6} -10" fill="none" stroke="${col.bark2}" stroke-width="5"/>`;
+ const dt=[[-34,20],[-22,34],[-40,38],[-28,50],[36,22],[24,36],[42,40],[30,52]].map(([x,y])=>`<ellipse cx="${cx+x}" cy="${cy+y}" rx="7.5" ry="10" fill="${col.date}"/><ellipse cx="${cx+x-2}" cy="${cy+y-3}" rx="2" ry="3" fill="#fff" opacity=".35"/>`).join('');
+ return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 440" width="460" height="440" ${live?'role="img" aria-label="نخلة كل ورقة فيها مادة، والأخضر خلصته"':''}><circle cx="318" cy="120" r="74" fill="${col.sun}"/><path d="M-900 408H0Q120 372 230 396T460 384H1400V470H-900Z" fill="${col.sand}"/><path d="M212 226Q214 330 194 420H266Q246 330 248 226Z" fill="${col.bark}"/>${tr}${fr}${dt}<circle cx="${cx}" cy="${cy}" r="17" fill="${col.bark}"/></svg>`};
+const isDark=()=>document.documentElement.dataset.theme?document.documentElement.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+const PC=k=>k?{rib:'#1e6b4a',done:'#3ecb8d',now:'#c2183c',open:'#ffd08a',edge:'#ffd08a',lock:'#7f4a4c',bark:'#2a0f17',bark2:'#6b3035',date:'#c2183c',sun:'#e98b4e',sand:'#35131d'}:{rib:'#0a5a3a',done:'#0a7a4c',now:'#c2183c',open:'#fff6e6',edge:'#0a5a3a',lock:'#e39a55',bark:'#5a2a1e',bark2:'#8a4a30',date:'#7c1230',sun:'#fff0cf',sand:'#e98b4e'};
+const li=(c,sub,x='')=>`<li><button class="c" data-c="${c.id}"><b>${c.n}</b><small><bdi>${c.id}</bdi>${p.hrs?' · '+hr(c.h):''}${sub?' · '+sub:''}</small></button>${x}</li>`;
+const opt=(v,t,z)=>`<option value="${v}" ${v==z?'selected':''}>${t}</option>`;
+const pickC=id=>`<select id="${id}" class="sel" aria-label="المادة">${LVS().map((t,i)=>{const k=C.filter(c=>c.l==i+1);return k.length?`<optgroup label="المستوى ${t}">${k.map(c=>opt(c.id,c.n,s.sel)).join('')}</optgroup>`:''}).join('')}</select>`;
+const sec=(h,cl='')=>`<section class="band w ${cl}">${h}</section>`;
+let flt='all',qq='',bf='open',sc=0,as=0,Qz;
+const TEN={ask:['اسأل','وش قبلها ووش تفتح لك'],map:['خط المترو','كل مادة محطة، وكل تخصص لون'],orbit:['المدارات','مادتك هي الشمس'],tower:['العمارة','نوّر شبابيكك لين السطح'],gps:['الملاحة','أقصر طريق لأي مادة'],board:['لوحة المطار','المفتوح لك واللي ينتظر'],plan:['المخطط','كل أترامك لين التخرج'],threads:['الخيوط','المواد كلها مربوطة ببعض'],quiz:['التحدي','تعرف خطتك؟']};
+const tenH=a=>sec(`<h2>شوف جدولك على كيفك</h2>${a?'<p>مترو، عمارة، مدارات، لوحة مطار. اختر الشكل اللي يعجبك.</p>':''}<div class="ten">${Object.entries(TEN).map(([k,x])=>`<a class="v-${k} t" href="#${k}"><b>${x[0]}</b>${x[1]}</a>`).join('')}</div>`);
+const terms=(T,o,h)=>`<div class="terms">${T.map((g,i)=>`<section><h3>${i+o==1?'الترم الجاي':'الترم رقم '+(i+o)}<span>${unit(sum(g))}</span></h3>${g.map(k=>`<button ${h?`data-h="${k}" data-k="${i+o}" class="${s.hold[k]?'hold':''}"`:`data-c="${k}"`}>${nm(k)}</button>`).join('')||'ما فيه مواد متاحة'}</section>`).join('')}</div>`;
+const stuck=l=>l.length?`<p>ما قدرنا نرتب: ${l.map(nm).join('، ')}. ارفع حد الترم أو راجع علاماتك.</p>`:'';
+const capper=()=>{const r=$('#cap');if(r){r.onchange=()=>{s.cap=+r.value;draw();$('#cap')?.focus()};r.oninput=()=>r.parentNode.querySelector('b').textContent=unit(+r.value)}};
+const onPick=()=>$('#pk').onchange=e=>{s.sel=e.target.value;draw()};
+const V={
+term:['ترمي',()=>{const pc=Math.floor(sum(D)/p.sum*100);
+ if(s.fresh)return`<section class="hero w"><div class="tx"><h2 style="font-size:clamp(34px,7vw,56px)">وش باقي لك وتتخرج؟</h2><p>اختر تخصصك، وعلّم المواد اللي خلصتها من أي مستوى، ونحسب لك الباقي. الحين مفتوح: ${p.n}.</p><div class="row"><button class="go" data-pick>${S.p[S.plan]&&S.set?'غيّر تخصصك':'اختر تخصصك'}</button><a class="go alt" href="#courses" style="text-decoration:none">أضيف موادي</a></div>
+ <label for="lvl">أو إذا ماشي على الخطة بالضبط، أنا الحين في</label><select id="lvl"><option value="">اختر المستوى</option>${LVS().map((x,i)=>opt(i+1,'المستوى '+x,0)).join('')}</select></div>${palm(PC(isDark()),1)}</section>`+tenH();
+ const{T,left}=schedule(),now=T[0]||[],rest=C.filter(c=>st(c)=='open'&&!now.includes(c.id)&&!c.last),L=eff(),rem=C.filter(c=>!E.has(c.id)),late=rem.filter(c=>c.l<L),ahead=[...E].filter(i=>M[i].l>L);
+ const tl=tails(),tm=Math.max(2,...now.map(i=>tl[i])),must=now.filter(i=>tl[i]==tm||T.length<schedule({[i]:1}).T.length),good=now.filter(i=>!must.includes(i)&&M[i].out.length),easy=now.filter(i=>!must.includes(i)&&!M[i].out.length);const grp=(c,h,t,a)=>a.length?`<h3 class="g" style="--c:${c}">${h}</h3><p>${t}</p><ul class="cr">${a.map(i=>li(M[i],lead(i),`<button class="x" data-hold="${i}">أجّلها</button>`)).join('')}</ul>`:'';const lead=i=>{const n=walk(i,'out').size;return n?`وراها ${mat(n)}`:''};
+ return`<section class="hero w"><div class="tx"><div class="num">${pc}%</div><p>${left.length?'فيه مواد ما قدرنا نرتبها، شوفها تحت.':T.length?`${s.now.length?'بعد هذا الترم باقي لك':'باقي لك'} <b>${trm(T.length)}</b> وتتخرج، إذا مشيت على هذا الجدول.`:s.now.length?'هذا آخر ترم لك، بالتوفيق.':'مبروك التخرج.'}</p>
+ <p>ساعاتك تعادل المستوى ${LV[L]}${late.length?`، وعليك ${mat(late.length)} من مستويات قبله`:''}${ahead.length?`، وسابق الخطة بـ${mat(ahead.length)}`:''}.</p><a class="go" href="#courses" style="display:inline-block;text-decoration:none">عدّل موادي</a></div>${palm(PC(isDark()),1)}</section>`
+ +(rem.length||s.now.length?sec(`<h2>وش عليك</h2><div class="trio"><div style="--c:var(--leaf)"><div class="num">${sum(D)}</div>${p.hrs?'ساعة':'مادة'} خلصتها</div><div style="--c:#ffb765"><div class="num">${sum(s.now)}</div>تاخذها الحين</div><div style="--c:var(--hot)"><div class="num">${p.sum-sum(E)}</div>باقية عليك</div></div>${late.length?`<h3>متأخرة عليك من مستويات سابقة</h3><ul class="cr">${late.map(c=>li(c,'المستوى '+LV[c.l]+(st(c)=='lock'?' · تنتظر '+why(c).join('، '):' · تقدر تسجلها'))).join('')}</ul>`:''}`):'')
+ +sec(`<h2>${now.length?'سجّل هذي الترم الجاي':'ما بقى شي تسجله'}</h2>${now.length?`<p>${mat(now.length)}${p.hrs?` بمجموع ${hr(sum(now))}`:''}${s.now.length?'، على أساس إنك تنجح في مواد هذا الترم':''}.</p><label for="cap">أقصى حد بالترم: <b>${unit(s.cap)}</b><input id="cap" type="range" min="${p.hrs?9:3}" max="${p.hrs?Math.max(24,p.top):9}" value="${s.cap}"></label>
+ ${grp('var(--hot)','لازم الحين','بداية أطول سلسلة مواد باقية عليك، أو تأجيلها يأخّر تخرجك.',must,1)}${grp('var(--leaf)','يفضّل الحين','تفتح لك مواد بعدها، وتأجيلها يضيّق عليك.',good,1)}${grp('#ffb765','تكمّل بها جدولك','ما توقف شي، وتقدر تأجلها إذا تبي ترم أخف.',easy,1)}`:''}${Object.keys(s.hold).length+Object.keys(s.pin).length?'<button class="go alt" id="rs">ألغِ تعديلاتي ورجّع الاقتراح</button>':''}`,'sand')
+ +(rest.length?sec(`<h2>يفضّل تأخّرها</h2><p>مفتوحة لك، بس اللي فوق أولى منها وتلحق عليها بعدين. إذا تبي وحدة منها الحين اضغط «قدّمها».</p><ul class="cr">${rest.map(c=>li(c,lead(c.id),`<button class="x add" data-pin="${c.id}">قدّمها</button>`)).join('')}</ul>`):'')
+ +(T.length>1?sec(`<h2>طريقك لين التخرج</h2>${terms(T.slice(1),2)}${stuck(left)}`,'sand'):left.length?sec(stuck(left)):'')+tenH()},()=>{
+ const L=$('#lvl');if(L)L.onchange=()=>{const l=+L.value;if(l)fillTo(l)};capper();
+ $$('[data-hold]').forEach(b=>b.onclick=()=>{const n0=schedule().T.length;delete s.pin[b.dataset.hold];s.hold[b.dataset.hold]=1;draw();const dn=schedule().T.length-n0;toast('أجّلنا '+nm(b.dataset.hold)+(dn>0?'، وانتبه: تخرجك يتأخر '+trm(dn):' وتخرجك في موعده'))});
+ $$('[data-pin]').forEach(b=>b.onclick=()=>{delete s.hold[b.dataset.pin];s.pin[b.dataset.pin]=1;draw();toast('قدّمنا '+nm(b.dataset.pin)+' وبدّلنا اللي أقل أهمية')});
+ $('#rs')&&($('#rs').onclick=()=>{s.hold={};s.pin={};draw()})}],
+courses:['موادي',()=>{const{T,left}=schedule(),F={all:'الكل',rem:'الباقية',now:'آخذها الحين',done:'خلصتها'};
+ return`<div class="sum w" aria-live="polite"><span>خلصت <b>${sum(D)}</b></span>${s.now.length?`<span>الحين <b>${sum(s.now)}</b></span>`:''}<span>باقي <b>${p.sum-sum(E)}</b> ${p.hrs?'ساعة':'مادة'}</span><span>${left.length?'':T.length?`تتخرج بعد <b>${trm(T.length)}</b>`:'<b>آخر ترم</b>'}</span></div>`
+ +sec(`<h2>حط موادك مثل ما هي</h2><p>مو لازم بالترتيب. قدام كل مادة اختر «خلصتها» أو «الحين»، واللي تتركها نحسبها باقية عليك.</p><div class="row"><input id="q" type="search" placeholder="ابحث باسم المادة أو رمزها" aria-label="ابحث" autocomplete="off"><select id="lvl" class="sel" style="flex:1 1 170px" aria-label="تعبئة سريعة"><option value="">تعبئة سريعة</option>${LVS().map((x,i)=>opt(i+1,i?'خلصت كل اللي قبل '+x:'توّي بديت',s.lvl)).join('')}</select><button class="go alt" id="clr">امسح الكل</button></div><div class="row flt" style="margin-top:12px">${Object.entries(F).map(([k,t])=>`<button data-f="${k}" aria-pressed="${flt==k}">${t}</button>`).join('')}</div>`)
+ +`<div class="w" style="padding-bottom:34px">${LVS().map((t,i)=>{const k=C.filter(c=>c.l==i+1);return k.length?`<div class="lv"><div class="hd"><h3>المستوى ${t}</h3><button class="tg" data-lv="${i+1}">${k.every(c=>D.has(c.id))?'شِل الكل':'خلصته كله'}</button></div><div class="gd">${k.map(c=>{const z=st(c);return`<div class="it" data-n="${c.n} ${c.id}" data-z="${z}"><button data-c="${c.id}">${c.n}<small><bdi>${c.id}</bdi>${p.hrs?' · '+hr(c.h):''}${z=='lock'?' · مقفلة':''}</small></button><button class="tg" data-m="${c.id}" data-k="done" aria-pressed="${z=='done'}" aria-label="خلصت ${c.n}">خلصتها</button><button class="tg w2" data-m="${c.id}" data-k="now" aria-pressed="${z=='now'}" aria-label="آخذ ${c.n} الحين">الحين</button></div>`}).join('')}</div></div>`:''}).join('')}</div>`},()=>{
+ $$('[data-m]').forEach(b=>b.onclick=()=>mark(b.dataset.m,b.getAttribute('aria-pressed')=='true'?'':b.dataset.k));
+ $$('[data-lv]').forEach(b=>b.onclick=()=>{const k=C.filter(c=>c.l==b.dataset.lv).map(c=>c.id),g=new Set(k);if(k.every(i=>D.has(i))){k.forEach(i=>walk(i,'out').forEach(x=>g.add(x)));put(s.done.filter(i=>!g.has(i)),s.now.filter(i=>!g.has(i)),'شلنا المستوى واللي يعتمد عليه')}else{k.forEach(i=>walk(i,'pre').forEach(x=>g.add(x)));put([...s.done,...g],s.now,'علّمنا المستوى كامل ومتطلباته')}});
+ $('#clr').onclick=()=>put([],[],'مسحنا كل العلامات');$('#lvl').onchange=e=>{const l=+e.target.value;if(l)fillTo(l)};
+ const f=nz;
+ const go=()=>{const q=f(qq);$$('.it').forEach(b=>{const z=b.dataset.z;b.style.display=f(b.dataset.n).includes(q)&&(flt=='all'||(flt=='rem'?z=='open'||z=='lock':z==flt))?'':'none'});$$('.lv').forEach(r=>r.style.display=[...r.querySelectorAll('.it')].some(x=>!x.style.display)?'':'none')};
+ $('#q').value=qq;$('#q').oninput=e=>{qq=e.target.value;go()};$$('[data-f]').forEach(b=>b.onclick=()=>{flt=b.dataset.f;$$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x==b));go()});go()}],
+ten:['على كيفك',()=>tenH(1)],
+map:['الخريطة',()=>{const c=M[s.sel],a=walk(c.id,'pre'),b=walk(c.id,'out'),on=new Set([c.id,...a,...b]);
+ const K=C.filter(c=>c.pre.length||c.out.length||c.co.length),L=[...new Set(K.map(c=>c.l))].sort((x,y)=>x-y),col={},Yp={},cw=132,rh=66,R0=Math.max(8,...L.map(l=>K.filter(c=>c.l==l).length));
+ L.forEach(l=>{col[l]=K.filter(c=>c.l==l);const w=c=>{const q=pr(c).filter(x=>Yp[x]!=null);return q.length?q.reduce((t,x)=>t+Yp[x],0)/q.length:99};col[l].sort((x,y)=>w(x)-w(y));col[l].forEach((c,i)=>Yp[c.id]=i+(R0-col[l].length)/2)});
+ const mx=Math.max(...L.map(l=>col[l].length)),W=L.length*cw+40,H=Math.max(8,mx)*rh+60,X=c=>W-20-cw/2-L.indexOf(c.l)*cw,Y=c=>56+Yp[c.id]*rh,cl=c=>/^(MATH|STAT)/.test(c.id)?'#2f6fe0':/^PHYS/.test(c.id)?'#d3372f':/^ENG/.test(c.id)?'#8a45c4':/^CHEM/.test(c.id)?'#d67a00':/^GS/.test(c.id)?'#8b7b80':'#12915c';
+ let e='',n='';K.forEach(q=>pr(q).forEach(k=>{const f=M[k],x=X(f),y=Y(f),u=X(q),v=Y(q),h=on.has(k)&&on.has(q.id),g=(x-u)/2||40;e+=`<path class="${h?'':'dim'}" d="M${x} ${y}C${x-g} ${y} ${u+g} ${v} ${u} ${v}" fill="none" stroke="${cl(f)}" stroke-width="${h?5:3}"/>`}));
+ K.forEach(q=>{const z=q.id==c.id;n+=`<g class="st ${on.has(q.id)?'':'dim'}" data-s="${q.id}"><circle cx="${X(q)}" cy="${Y(q)}" r="24" fill="transparent"/><circle cx="${X(q)}" cy="${Y(q)}" r="${z?14:9}" style="fill:${D.has(q.id)||z?cl(q):'var(--bg)'}" stroke="${cl(q)}" stroke-width="4"/><text x="${X(q)}" y="${Y(q)+29}" text-anchor="middle" font-size="${z?14:12.5}" font-weight="${z?600:500}" style="stroke:var(--bg);stroke-width:5;paint-order:stroke">${q.n.length>19?q.n.slice(0,18)+'…':q.n}</text></g>`});
+ return sec(`<h2>وش يوصلك لوش</h2><p>اضغط أي مادة ويبقى مضاء بس طريقها. الدائرة المعبّاة خلصتها، والمواد اللي ما لها ارتباط مو في الخريطة.</p>${pickC('pk')}<div class="info"><b>${c.n}</b>: ${a.size?`قبلها ${mat(a.size)}`:'ما لها متطلب سابق'}، و${b.size?`تفتح ${mat(b.size)} على طول الطريق`:'ما تفتح مواد ثانية'}. <button data-c="${c.id}" style="text-decoration:underline">التفاصيل</button></div><div class="scroll map"><svg width="${W}" height="${H}" direction="ltr" role="img" aria-label="خريطة المتطلبات">${L.map((l,i)=>`<text x="${W-20-cw/2-i*cw}" y="20" text-anchor="middle" font-size="14">${LV[l]}</text>`).join('')}${e}${n}</svg></div>`)},()=>{
+ $('#pk').onchange=e=>{s.sel=e.target.value;draw(1)};$$('[data-s]').forEach(b=>b.onclick=()=>{s.sel=b.dataset.s;draw()});
+ const w=$('.map'),g=$(`[data-s="${s.sel}"]`);if(g&&!keepX){const a=g.getBoundingClientRect(),b=w.getBoundingClientRect();w.scrollLeft+=a.left+a.width/2-b.left-b.width/2}}],
+delay:['لو تأخرت',()=>{const c=M[s.sel],N={};C.forEach(k=>N[k.id]=k.l);N[c.id]=c.l+s.late;const E=[...walk(c.id,'out')].map(i=>M[i]);
+ for(let r=0;r<14;r++)E.forEach(k=>N[k.id]=Math.max(k.l,...k.co.map(q=>N[q]),...k.pre.map(q=>N[q]+1)));
+ const z=C.find(k=>k.last);if(z&&z!=c)N[z.id]=Math.max(N[z.id],1+Math.max(...C.filter(k=>k!=z).map(k=>N[k.id])));if(z&&z!=c&&!E.includes(z)&&N[z.id]>z.l)E.push(z);
+ E.sort((a,b)=>(N[b.id]>b.l)-(N[a.id]>a.l)||a.l-b.l);const Q=E.filter(k=>N[k.id]>k.l),g=Math.max(...Object.values(N))-p.max;
+ return sec(`<h2>وش يصير لو تأخرت مادة؟</h2><p>اللي يطيح يتأخر معها عن موعده في الخطة، واللي يبقى واقف تلحق عليه.</p><div class="row">${pickC('pk')}<select id="lt" class="sel" aria-label="مدة التأخير">${opt(1,'تأخرت ترم',s.late)}${opt(2,'تأخرت ترمين',s.late)}</select><button class="go" id="push">ادفعها</button></div>
+ <div class="scroll" style="margin-top:16px"><div class="floor"><div class="tile f1" data-f><span>${cut(c.n,24)}</span></div>${E.map(k=>`<div class="tile" ${N[k.id]>k.l?'data-f':''}><span>${cut(k.n,24)}</span></div>`).join('')}</div></div>
+ <p class="num big">${Q.length?`تتأخر معها ${mat(Q.length)}`:'ما تتأخر معها ولا مادة'}، ${g>0?`والتخرج يتأخر ${trm(g)}`:'وتخرجك في موعده'}</p>
+ ${Q.length?`<div class="late">${Q.map(k=>`<span>${k.n}</span><span>من المستوى ${k.l} إلى ${N[k.id]}</span>`).join('')}</div>`:''}<p>الحسبة على مواعيد الخطة الأصلية، وما تدخل فيها شروط الساعات ولا حد الساعات بالترم.</p>`)},()=>{
+ $('#pk').onchange=e=>{s.sel=e.target.value;draw()};$('#lt').onchange=e=>{s.late=+e.target.value;draw()};
+ const run=()=>{const t=$$('.tile');t.forEach(x=>{x.style.transitionDelay='0ms';x.classList.remove('fall')});let n=0;setTimeout(()=>t.forEach(x=>{if('f'in x.dataset){x.style.transitionDelay=n++*100+'ms';x.classList.add('fall')}}),400)};$('#push').onclick=run;run()}],
+gpa:['المعدل',()=>{const R=s.now.length?s.now:schedule().T[0]||[];return sec(`<h2>كم بيصير معدلك؟</h2><p>${s.gset?'':'المعدل والتقديرات هنا مثال، غيّرها بأرقامك. '}المعدل من 5.</p><div class="gpa"><div><div class="f"><label for="g0">معدلك الحالي<input id="g0" inputmode="decimal" value="${esc(s.g)}"></label><label for="g1">ساعاتك المحسوبة<input id="g1" inputmode="numeric" value="${esc(s.gh||(p.hrs?sum(D):60))}"></label><label for="g2">المعدل اللي تبيه<input id="g2" inputmode="decimal" value="${esc(s.t)}"></label></div>
+ <h3>تقديراتك المتوقعة ${s.now.length?'لهذا الترم':'للترم الجاي'}</h3>${R.map(i=>`<div class="gr"><span>${nm(i)}</span><input data-h="${i}" id="h-${i}" inputmode="numeric" aria-label="ساعات ${nm(i)}" value="${esc(s.hh[i]??(M[i].h||3))}"><select dir="ltr" data-g="${i}" id="r-${i}" aria-label="تقدير ${nm(i)}">${G.map(x=>opt(x[0],x[0],s.gr[i]||'B+')).join('')}</select></div>`).join('')||'<p>ما بقى مواد.</p>'}</div><div class="res" id="res" aria-live="polite"></div></div>`)},()=>{
+ const num=v=>parseFloat(String(v).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٫,]/g,'.'));
+ const calc=()=>{const g=num($('#g0').value),h=num($('#g1').value),t=num($('#g2').value);let a=0,b=0;$$('[data-h]').forEach(e=>{const u=num(e.value)||0;a+=u;b+=u*G.find(x=>x[0]==$(`#r-${e.dataset.h}`).value)[1]});
+  if(!(g>=0&&g<=5&&h>=0&&a+h>0)){$('#res').textContent='اكتب معدل من 0 إلى 5 وعدد ساعات صحيح.';return}
+  const n=(g*h+b)/(h+a),x=n-g,r=a?(t*(h+a)-g*h)/a:NaN;
+  $('#res').innerHTML=say(`<div>معدلك التراكمي بيصير</div><div class="num">${n.toFixed(2)}</div><div>${Math.abs(x)<.005?'ثابت مثل ما هو':x>0?`يرتفع ${x.toFixed(2)}`:`ينزل ${(-x).toFixed(2)}`}، ومعدل الترم ${a?(b/a).toFixed(2):'-'}</div>${t>=0&&t<=5&&a?`<p style="margin-top:16px"><b>عشان توصل ${t.toFixed(2)}:</b> ${r>5?'ما يكفي ترم واحد حتى لو جبت A+ في كل المواد.':r<=1?'واصلها أو قريب جدًا، كمّل على نفس المستوى.':`لازم معدل الترم ${(Math.ceil(r*100-1e-6)/100).toFixed(2)} أو أعلى.`}</p>`:''}`)};
+ $$('.gpa input,.gpa select').forEach(e=>e.oninput=()=>{s.gset=1;s.g=$('#g0').value;if(e.id=='g1')s.gh=e.value;s.t=$('#g2').value;if(e.dataset.h)s.hh[e.dataset.h]=e.value;if(e.dataset.g)s.gr[e.dataset.g]=e.value;save();calc()});calc()}],
+card:['بطاقتي',()=>sec(`<div class="gpa"><div><h2>بطاقتك جاهزة للنشر</h2><p>صورة فيها تقدمك وكم باقي لك. اسمك اختياري وما ينحفظ إلا عندك.</p><label for="nmx">الاسم على البطاقة<input id="nmx" class="sel" style="display:block;width:100%;max-width:330px;margin:4px 0 14px" maxlength="24" value="${esc(S.name||'')}"></label><button class="go" id="dl" hidden>احفظ الصورة</button><p id="dn">اضغط على الصورة مطوّلًا لحفظها أو مشاركتها.</p></div><img id="cv" alt="بطاقة تقدمك"></div>`),()=>{
+ const paint=async()=>{load();const c=document.createElement('canvas');c.width=1080;c.height=1350;const x=c.getContext('2d'),{T,left}=schedule(),pc=Math.floor(sum(D)/p.sum*100);
+  try{await Promise.all([document.fonts.load('700 80px Marhey','مساري 7'),document.fonts.load('500 40px "Readex Pro"','مساري 7')])}catch{}
+  const g=x.createLinearGradient(0,0,0,1350);g.addColorStop(0,'#ffb765');g.addColorStop(1,'#ffd79b');x.fillStyle=g;x.fillRect(0,0,1080,1350);
+  const im=new Image;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(palm(PC(0)));try{await im.decode()}catch{}
+  x.fillStyle='#e98b4e';x.fillRect(0,1240,1080,110);x.drawImage(im,60,350,960,918);x.fillStyle='#e98b4e';x.fillRect(0,1190,1080,160);
+  x.direction='rtl';x.textAlign='right';x.fillStyle='#2b0d1a';const w=(t,f,y,sz)=>{do x.font=f.replace('#',sz);while(x.measureText(t).width>940&&(sz-=2)>20);x.fillText(t,1010,y)};
+  w(S.name||'مساري في طيبة','700 #px Marhey, Tahoma',120,60);w(p.n,'500 #px "Readex Pro", Tahoma',182,36);w(pc+'%','700 #px Marhey, Tahoma',385,190);
+  w(T.length&&!left.length?say(`وباقي لي ${trm(T.length)}`):D.size==C.length?'خلصت، الحمد لله':'على الطريق','500 #px "Readex Pro", Tahoma',1295,52);if($('#cv'))$('#cv').src=c.toDataURL('image/png');return c};
+ paint();$('#nmx').oninput=e=>{S.name=e.target.value;save();paint()};
+ (async()=>{const d=await window.claude?.use?.('downloads');if(!$('#dl'))return;$('#dl').hidden=false;if(!d){$('#dl').onclick=async()=>{const c=await paint(),a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='masari-taibah.png';a.click()};return}$('#dl').onclick=async()=>{const c=await paint();c.toBlob(async b=>{try{await d.save({filename:'masari-taibah.png',data:b})}catch{$('#dn').textContent='ما انحفظت. اضغط على الصورة مطوّلًا لحفظها.'}})}})().catch(()=>{})}],
+ask:['اسأل',()=>{const c=M[s.sel],z=st(c),up=walk(c.id,'pre'),dn=walk(c.id,'out'),q=pr(c),far=a=>[...a].map(i=>M[i]).sort((x,y)=>x.l-y.l),
+ B=(a,o,e)=>a.length?a.map(i=>`<button class="bg1 ${o}" data-g="${i}">${nm(i)}<small>المستوى ${LV[M[i].l]}${D.has(i)?' · خلصتها':E.has(i)?' · تاخذها الحين':''}</small></button>`).join(''):`<div class="no">${e}</div>`,
+ chain=(a,t)=>a.length?`<h4>${t}</h4><div class="hits" style="margin:0">${a.map(k=>`<button data-g="${k.id}">${k.n}</button>`).join('')}</div>`:'',
+ slip=n=>{const N={};C.forEach(k=>N[k.id]=k.l);N[c.id]+=n;for(let r=0;r<16;r++)dn.forEach(i=>{const k=M[i];N[i]=Math.max(k.l,...k.co.map(x=>N[x]),...k.pre.map(x=>N[x]+1))});const e=C.find(k=>k.last);if(e&&e!=c)N[e.id]=Math.max(N[e.id],1+Math.max(...C.filter(k=>k!=e).map(k=>N[k.id])));return Math.max(...Object.values(N))-p.max},g=slip(1),hot=[...C].map(k=>[walk(k.id,'out').size,k]).sort((a,b)=>b[0]-a[0]).slice(0,5).filter(x=>x[0]).map(x=>x[1]);
+ const can=z=='done'?'خلصتها من قبل':z=='now'?'تاخذها هذا الترم':z=='open'?'إيه، تقدر تسجلها الترم الجاي':'لا، باقي عليك: '+why(c).join('، ');
+ return sec(`<h2>اسأل عن أي مادة</h2><p>وش لازم تخلص قبلها، ووش تفتح لك، وتقدر تسجلها الحين ولا لا.</p><div class="aq"><input id="aq" type="search" autocomplete="off" placeholder="اكتب اسم المادة أو رمزها" aria-label="اسأل عن مادة"></div><div class="hits" id="hits" aria-live="polite">${hot.map(k=>`<button data-g="${k.id}">${k.n}</button>`).join('')}</div>
+ <div class="askg"><div><h3>لازم تخلص قبلها${c.co.length?' أو معها':''}</h3>${B(q,'',c.unk?'متطلبها مو واضح في موقع الجامعة، اسأل القسم':c.last?'تجي في الآخر، بعد باقي المواد':'ولا شي، سجّلها متى ما تبي')}${c.min?`<div class="no" style="margin-top:8px">وتكون مخلص ${hr(c.min)}</div>`:''}${chain(far(up).filter(k=>!q.includes(k.id)),'وقبلهم')}</div>
+ <div class="c0"><div class="num">${c.n}</div><bdi>${c.id}</bdi>، المستوى ${LV[c.l]}${p.hrs?'<br>'+hr(c.h):''}<br><span class="yes">أقدر آخذها؟ ${can}</span><br><button data-c="${c.id}" style="text-decoration:underline">علّمها خلصتها أو الحين</button></div>
+ <div><h3>تفتح لك</h3>${B(c.out,'o','ما تفتح مواد ثانية')}${chain(far(dn).filter(k=>!c.out.includes(k.id)),'وبعدهم')}</div></div>
+ <div class="facts"><div><b>${up.size?mat(up.size):'ولا مادة'}</b>لازم تمر عليها لين توصلها</div><div><b>${dn.size?mat(dn.size):'ولا مادة'}</b>واقفة عليها بعدها</div><div><b>${g>0?'يتأخر '+trm(g):'ما يتأخر'}</b>تخرجك لو أجّلتها ترم</div></div>`)},()=>{
+ const pick=()=>$$('.v-ask [data-g]').forEach(b=>b.onclick=()=>{s.sel=b.dataset.g;draw();scrollTo(0,0)}),h=$('#hits'),h0=h.innerHTML;pick();
+ const SW=new Set('وش ايش شنو هل ماهي ما هي هو قبل بعد قبلها بعدها لازم اخلص تخلص خلص تفتح تفتحلي تفتحلك يفتح لي لك ماده الماده مواد متطلب متطلبات اقدر اخذ اسجل عن مع لو اذا في من الترم الجاي'.split(' '));
+ $('#aq').oninput=e=>{const w=e.target.value.replace(/[؟?.,،]/g,' ').split(/\s+/).map(nz).filter(x=>x&&!SW.has(x)),raw=nz(e.target.value.replace(/[؟?.,،]/g,' '));
+  if(!raw){h.innerHTML=h0;return pick()}
+  const sc=C.map(c=>{const t=nz(c.n),i=c.id.toLowerCase();let n=0;for(const x of w){const y=x.replace(/^(وال|بال|لل|ال)/,'');if(t.includes(x)||i.includes(x))n+=3;else if(y.length>1&&t.includes(y))n+=2}if(i==raw)n+=9;if(t==w.join(''))n+=5;return[n,c]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||a[1].l-b[1].l),top=sc[0]?.[0],L=sc.filter(x=>x[0]>=top-1).slice(0,8);
+  h.innerHTML=L.map(x=>`<button data-g="${x[1].id}">${x[1].n}</button>`).join('')||'<span>ما لقينا مادة بهذا الاسم في خطتك</span>';pick()};
+ $('#aq').onkeydown=e=>{if(e.key=='Enter')h.querySelector('[data-g]')?.click()}}],
+orbit:['',()=>sec(`<h2>مادتك هي الشمس</h2><p>الأزرق قبلها، والأخضر تفتحه. اضغط أي كوكب ويصير هو الشمس.</p>${pickC('pk')}<svg id="orb" width="100%" role="img" aria-label="مدارات المادة"></svg>`),()=>{onPick();
+ const o=$('#orb'),W=o.clientWidth||360,ph=W<640,H=ph?720:600,cx=W/2,cy=H/2,R=ph?[118,240]:[Math.min(190,W*.2),Math.min(400,W*.38)],sq=ph?1:.66,rx=r=>ph?Math.min(r,W/2-48):r;o.setAttribute('height',H);o.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ let q='';for(let i=0;i<90;i++)q+=`<circle cx="${i*397%W}" cy="${i*211%H}" r="${i%7?.8:1.7}" fill="#fff" opacity="${.25+i%5*.12}"/>`;R.forEach(r=>q+=`<ellipse cx="${cx}" cy="${cy}" rx="${rx(r)}" ry="${r*sq}" fill="none" stroke="#5a66b8" stroke-dasharray="2 7"/>`);
+ const c=M[s.sel],pos={[c.id]:[cx,cy]},K=(i,k)=>k=='pre'?pr(M[i]):M[i].out;let ln='',pp='';
+ const side=(k,dr,col)=>{const a=K(c.id,k),b=[...new Set(a.flatMap(i=>K(i,k)))].filter(i=>!a.includes(i));[a,b].forEach((g,ri)=>g.forEach((id,j)=>{const sp=ri?(ph?1.7:2.5):1.9,t=g.length<2?0:-sp/2+sp*j/(g.length-1),an=(ph?(dr>0?-Math.PI/2:Math.PI/2):(dr>0?0:Math.PI))+t,r=R[ri]+(ph&&ri&&g.length>3?(j%3-1)*44:0),x=cx+Math.cos(an)*rx(r),y=cy+Math.sin(an)*r*sq,z=ri?11:20;pos[id]=[x,y];
+  (ri?a.filter(m=>K(m,k).includes(id)):[c.id]).forEach(m=>{const v=pos[m];ln+=`<line x1="${v[0]}" y1="${v[1]}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="${ri?1.5:3}" opacity="${ri?.55:.9}"/>`});
+  pp+=`<g class="st" data-g="${id}"><circle cx="${x}" cy="${y}" r="26" fill="transparent"/><circle cx="${x}" cy="${y}" r="${z}" fill="${col}"/><text x="${x}" y="${y+z+17}" text-anchor="middle" font-size="${ri?12.5:15}" font-weight="${ri?400:600}" fill="#eef0ff" stroke="#0b1030" stroke-width="4" paint-order="stroke">${nm(id)}</text></g>`}))};
+ side('pre',1,'#7fc8ff');side('out',-1,'#8ff0b4');
+ o.innerHTML=q+ln+`<radialGradient id="sg"><stop offset="0" stop-color="#ffd9a0"/><stop offset="1" stop-color="#ff8a3c"/></radialGradient><circle cx="${cx}" cy="${cy}" r="${ph?54:68}" fill="#ff9d5c" opacity=".2"/><circle cx="${cx}" cy="${cy}" r="${ph?43:55}" fill="url(#sg)"/><text x="${cx}" y="${cy+5}" text-anchor="middle" font-size="${ph?13:15}" font-weight="600" fill="#2a1200" stroke="#ffc88f" stroke-width="3" paint-order="stroke">${c.n}</text>`+pp;
+ $$('[data-g]').forEach(b=>b.onclick=()=>{s.sel=b.dataset.g;draw()})}],
+tower:['',()=>{let f='';for(let l=p.max;l;l--)f+=`<div class="fl"><b>${l}</b><div class="win">${C.filter(k=>k.l==l).map(k=>`<button data-w="${k.id}" class="${st(k)}" title="${k.n}">${cut(k.n,26)}</button>`).join('')}</div></div>`;return sec(`<h2>نوّر شبابيكك لين السطح</h2><p>كل دور مستوى، وكل شباك مادة. الإطار الذهبي مفتوح لك، اضغطه إذا خلصته وينوّر. نوّرت ${D.size} من ${C.length}.</p>`)+`<div class="sky w" style="margin-top:-24px"><div><div class="roof">${D.size==C.length?'مبروك التخرج':'سطح التخرج'}</div>${f}</div></div>`},()=>$$('[data-w]').forEach(b=>b.onclick=()=>{const i=b.dataset.w,z=st(M[i]);z=='lock'?sheet(i):mark(i,z=='done'?'':'done')})],
+gps:['',()=>{const c=M[s.sel],top=`<h2>وصّلني لهذي المادة</h2><p>أقصر طريق ترم بترم، حسب موادك.</p>${pickC('pk')}`;if(E.has(c.id))return sec(top+`<p class="num big">${D.has(c.id)?'وصلت، مخلصها من قبل':'أنت فيها هذا الترم'}. اختر مادة أبعد.</p>`);
+ const need=[...walk(c.id,'pre')].filter(i=>!E.has(i)),dp={},d=i=>dp[i]??=Math.max(1,...M[i].co.filter(q=>!E.has(q)).map(d),...M[i].pre.filter(q=>!E.has(q)).map(q=>d(q)+1)),T=d(c.id),g=[];[...need,c.id].forEach(i=>(g[d(i)]??=[]).push(i));
+ const rd=(i,z)=>{const x=i%2?22:78,a=`M50 0C50 30 ${x} 30 ${x} 50${z?'':`S50 72 50 100`}`;return`<div class="rd"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${a}" fill="none" stroke="#4b5058" stroke-width="28" vector-effect="non-scaling-stroke"/><path d="${a}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="12 10" vector-effect="non-scaling-stroke"/></svg><i style="left:${x}%;background:${z?'#1762d6':'#ffd400'}"></i></div>`};
+ return sec(top+`<p class="num big">${need.length?`تاخذها بعد ${T>1?trm(T-1):'ولا ترم'}، وقبلها ${mat(need.length)}`:'مفتوحة لك الترم الجاي على طول'}</p>${g.slice(1).map((k,i)=>`<div class="stp">${rd(i+1,i+1==T)}<div><h3>${i?'الترم رقم '+(i+1):'الترم الجاي'}</h3><div class="row">${k.map(x=>`<button class="sign ${x==c.id?'goal':''}" data-c="${x}">${nm(x)}</button>`).join('')}</div></div></div>`).join('')}${c.min?`<p>انتبه: لها شرط زيادة، تكون مخلص ${hr(c.min)}.</p>`:''}`)},()=>onPick()],
+board:['',()=>{const F={open:'تقدر تسجلها',lock:'تنتظر',now:'في الجو',done:'وصلت'},L=C.filter(c=>st(c)==bf);return sec(`<h2>رحلاتك الترم الجاي</h2><p>مثل لوحة المغادرة: وش تقدر تركبه، ووش للحين ينتظر.</p><div class="row flt">${Object.entries(F).map(([k,t])=>`<button data-b="${k}" aria-pressed="${k==bf}">${t} (${C.filter(c=>st(c)==k).length})</button>`).join('')}</div><table class="brd" style="margin-top:10px"><tbody>${L.map(c=>`<tr data-c="${c.id}"><td><bdi>${c.id}</bdi></td><td>${c.n}</td><td class="${bf=='lock'?'z':'k'}">${bf=='open'?(c.out.length?`تفتح ${mat(c.out.length)}`:'مفتوحة'):bf=='lock'?'تنتظر '+why(c).join('، '):F[bf]}</td></tr>`).join('')||'<tr><td colspan="3">ما فيه مواد هنا</td></tr>'}</tbody></table>`)},()=>$$('[data-b]').forEach(b=>b.onclick=()=>{bf=b.dataset.b;draw()})],
+plan:['',()=>{const{T,left}=schedule();return sec(`<h2>كل أترامك لين التخرج</h2><p>اضغط أي مادة تبي تأجلها ترم، ويعيد الترتيب.</p><label for="cap">أقصى حد بالترم: <b>${unit(s.cap)}</b><input id="cap" type="range" min="${p.hrs?9:3}" max="${p.hrs?Math.max(24,p.top):9}" value="${s.cap}"></label><p class="num big">${T.length?`${s.now.length?'بعد هذا الترم ':''}باقي ${trm(T.length)}`:'ما بقى شي'}</p>${Object.keys(s.hold).length?'<button class="go" id="rs">إلغاء التأجيلات</button>':''}${terms(T,1,1)}${stuck(left)}`)},()=>{capper();$('#rs')&&($('#rs').onclick=()=>{s.hold={};draw()});$$('[data-h]').forEach(b=>b.onclick=()=>{s.hold[b.dataset.h]=+b.dataset.k;draw()})}],
+threads:['',()=>sec(`<h2>كل المواد مربوطة ببعض</h2><p>الأزرق جاي من اللي قبلها، والبرتقالي رايح للي تفتحها.</p>${pickC('pk')}<div class="scroll map"><svg id="thr" role="img" aria-label="دائرة الخيوط"></svg></div>`),()=>{onPick();
+ const o=$('#thr'),W=Math.max(640,Math.min(860,$('.map').clientWidth)),R=W/2-132,cx=W/2,L=C.filter(c=>pr(c).length||c.out.length),A={};L.forEach((c,i)=>A[c.id]=-Math.PI/2+i/L.length*2*Math.PI);
+ const q=(i,r)=>[cx+Math.cos(A[i])*r,cx+Math.sin(A[i])*r],up=walk(s.sel,'pre'),dn=walk(s.sel,'out');let b='',f='';
+ L.forEach(c=>c.out.forEach(k=>{const[x,y]=q(c.id,R),[u,v]=q(k,R),I=up.has(c.id)&&(k==s.sel||up.has(k)),J=dn.has(k)&&(c.id==s.sel||dn.has(c.id)),h=`<path d="M${x} ${y}Q${cx+(x+u-2*cx)*.12} ${cx+(y+v-2*cx)*.12} ${u} ${v}" fill="none" stroke="${I?'#7fd0ff':J?'#ff9b5a':'#d8efe8'}" stroke-width="${I||J?3:1}" opacity="${I||J?1:.28}"/>`;I||J?f+=h:b+=h}));
+ const t=L.map(c=>{const[x,y]=q(c.id,R),[u,v]=q(c.id,R+13),g=A[c.id]*180/Math.PI,l=Math.cos(A[c.id])<-1e-6,z=c.id==s.sel,h=z||up.has(c.id)||dn.has(c.id);return`<g class="st" data-g="${c.id}"><circle cx="${x}" cy="${y}" r="${z?9:5}" fill="${z?'#fff':up.has(c.id)?'#7fd0ff':dn.has(c.id)?'#ff9b5a':'#d8efe8'}"/><text direction="ltr" transform="translate(${u} ${v})rotate(${l?g+180:g})" text-anchor="${l?'end':'start'}" dy="4.5" font-size="${z?16:12.5}" font-weight="${h?600:400}" style="fill:${h?'#fff':'#a9ccc6'}">${c.n}</text></g>`}).join('');
+ o.setAttribute('width',W);o.setAttribute('height',W);o.style.cssText='display:block;margin:auto';o.innerHTML=b+f+t;const w=$('.map');w.scrollLeft=-(W-w.clientWidth)/2;$$('[data-g]').forEach(b=>b.onclick=()=>{s.sel=b.dataset.g;draw()})}],
+quiz:['',()=>{if(C.filter(c=>pr(c).length).length<4)return sec('<h2>التحدي</h2><p>متطلبات هذي الخطة ما تكفي للأسئلة.</p>');const pk=a=>a[Math.random()*a.length|0],o=Math.random()<.5,K=c=>o?c.out:pr(c),c=pk(C.filter(c=>K(c).length)),y=pk(K(c)),bad=walk(c.id,o?'out':'pre'),R=C.filter(x=>x.id!=c.id&&!bad.has(x.id)&&x.n!=nm(y)&&!/^(GS|FE)/.test(x.id)),w=[];while(w.length<Math.min(3,R.length)){const r=pk(R);if(!w.includes(r))w.push(r)}Qz={c,y,o,K:K(c)};
+ return sec(`<div class="qz"><div class="num">${o?`لو خلصت ${c.n}، وش تفتح لك؟`:`وش لازم تخلص قبل ${c.n}؟`}</div><div class="ops">${[y,...w.map(x=>x.id)].sort(()=>Math.random()-.5).map(i=>`<button data-a="${i}">${nm(i)}</button>`).join('')}</div><p id="sc" aria-live="polite">جاوبت صح ${sc} من ${as}</p><button class="go" id="nx">السؤال اللي بعده</button></div>`)},()=>{if(!$('#nx'))return;$('#nx').onclick=()=>draw();$$('[data-a]').forEach(b=>b.onclick=()=>{const ok=b.dataset.a==Qz.y;as++;if(ok)sc++;$$('[data-a]').forEach(x=>{x.disabled=true;if(x.dataset.a==Qz.y)x.className='y'});if(!ok)b.className='n';$('#sc').textContent=`${ok?'صح عليك':'لا'}. ${Qz.o?`${Qz.c.n} تفتح ${Qz.K.map(nm).join('، ')}`:`قبل ${Qz.c.n}: ${Qz.K.map(nm).join('، ')}`}. جاوبت صح ${sc} من ${as}`})}]};
+const NAV=['term','courses','ask','delay','ten','gpa','card'];
+const sheet=i=>{const c=M[i],z=st(c),d=$('#dlg'),ch=a=>`<div class="chips">${a.map(k=>`<button data-c="${k}" class="${D.has(k)?'y':''}">${nm(k)}</button>`).join('')}</div>`,q=pr(c);
+ d.className='';d.innerHTML=say(`<h2>${c.n}</h2><p><bdi>${c.id}</bdi>، المستوى ${LV[c.l]}${p.hrs?'، '+hr(c.h):''}. ${z=='done'?'خلصتها.':z=='now'?'تاخذها هذا الترم.':z=='open'?'تقدر تسجلها الترم الجاي.':'مقفلة، ينقصك: '+why(c).join('، ')+'.'}</p>${q.length?`<h3>لازم قبلها${c.co.length?' أو معها':''}</h3>${ch(q)}`:''}${c.unk?'<p>متطلبها مو واضح في موقع الجامعة، تأكد من القسم.</p>':''}${c.min?`<p>وتحتاج ${hr(c.min)} مخلصة.</p>`:''}${c.last?'<p>نحطها في آخر ترم لحالها.</p>':''}${c.out.length?`<h3>تفتح لك</h3>${ch(c.out)}`:''}<div class="row"><button class="go" id="d1">${z=='done'?'ما خلصتها':'خلصتها'}</button><button class="go alt" id="d4">${z=='now'?'مو ماخذها':'آخذها الحين'}</button><button class="go alt" id="d2">طريقها</button><button class="go alt" id="d3">إغلاق</button></div>`);
+ if(!d.open)d.showModal();$('#d1').onclick=()=>{d.close();mark(i,z=='done'?'':'done')};$('#d4').onclick=()=>{d.close();mark(i,z=='now'?'':'now')};$('#d2').onclick=()=>{d.close();s.sel=i;save();location.hash=='#map'?draw():location.hash='map'};$('#d3').onclick=()=>d.close()};
+$('#dlg').onclick=e=>{if(e.target.id=='dlg')e.target.close()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)sheet(b.dataset.c);if(e.target.closest('#toast')&&e.target.id!='un')$('#toast').hidden=true;if(e.target.id=='un'){$('#toast').hidden=true;undo?.()}});
+let v='term',keepX=0;
+// the road beside the hadith: one stop per level, lit by finished courses; the traveller stands at the share of the plan done
+let rp=0,rs=0,rt=0,rf;
+const road=()=>{const o=$('#road'),W='M306 222C200 236 26 226 38 180S304 170 300 126S96 116 170 66';
+ let ry='';for(let i=0;i<16;i++)ry+=`<path d="M170 -22V-4" stroke="#ffd08a" stroke-width="4" stroke-linecap="round" transform="rotate(${i*22.5} 170 30)"/>`;
+ o.innerHTML=`<path d="${W}" fill="none" stroke="#0d5c41" stroke-width="30" stroke-linecap="round"/><path id="rw" d="${W}" fill="none" stroke="#1c7a58" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13"/><path id="rl" d="${W}" fill="none" stroke="#ffb765" stroke-width="7" stroke-linecap="round"/><g data-r="0" role="button" tabindex="0" aria-label="التخرج"><circle cx="170" cy="30" r="46" fill="transparent"/><g id="ray" style="transform:rotate(${rt}deg)">${ry}</g><circle class="rg" cx="170" cy="30" r="35" fill="#e98b4e"/><path d="M170 46C160 37 146 36 137 39V17C146 14 160 15 170 24C180 15 194 14 203 17V39C194 36 180 37 170 46Z" fill="#fff6e6"/><path d="M170 24V46M145 24q9-1 17 5M145 31q9-1 17 5M195 24q-9-1-17 5M195 31q-9-1-17 5" fill="none" stroke="#7c1230" stroke-width="2" stroke-linecap="round"/></g>`;
+ const w=$('#rw'),N=w.getTotalLength(),at=t=>w.getPointAtLength(N*t);let g='';
+ for(let l=1;l<=p.max;l++){const K=C.filter(c=>c.l==l);if(!K.length)continue;const n=K.filter(c=>D.has(c.id)).length,q=at((l-.6)/p.max*.95),x=q.x.toFixed(1),y=q.y.toFixed(1),f=n/K.length,z=2*Math.PI*13;
+  g+=`<g data-r="${l}" role="button" tabindex="0" aria-label="${say('المستوى '+LV[l])}"><circle cx="${x}" cy="${y}" r="20" fill="transparent"/><circle class="rg" cx="${x}" cy="${y}" r="13" fill="${f==1?'#ffb765':'#07402c'}" stroke="#cfe3d6" stroke-width="2.5"/><circle cx="${x}" cy="${y}" r="13" fill="none" stroke="#ffb765" stroke-width="4" stroke-dasharray="${f*z} ${z}" transform="rotate(-90 ${x} ${y})"/><text x="${x}" y="${+y+4.5}" fill="${f==1?'#2b0d1a':'#fff6e6'}">${l}</text></g>`}
+ o.insertAdjacentHTML('beforeend',g+'<g id="rv" pointer-events="none"><circle r="9" fill="#c2183c" stroke="#fff" stroke-width="3"/></g>');
+ const to=sum(D)/p.sum*.97,from=rp,t0=performance.now(),put=t=>{rp=t;const q=at(t);$('#rl').setAttribute('stroke-dasharray',`${N*t} ${N*2}`);$('#rl').style.opacity=t>0?1:0;$('#rv').setAttribute('transform',`translate(${q.x} ${q.y-22})`)};
+ cancelAnimationFrame(rf);put(from);const step=n=>{const k=Math.min(1,(n-t0)/900);put(from+(to-from)*(1-(1-k)**3));if(k<1)rf=requestAnimationFrame(step)};
+ matchMedia('(prefers-reduced-motion:reduce)').matches?put(to):rf=requestAnimationFrame(step);
+ const tell=()=>{const K=C.filter(c=>c.l==rs),n=K.filter(c=>D.has(c.id)).length,left=C.length-D.size;$('#rm').innerHTML=say(rs&&K.length?`<b>المستوى ${LV[rs]}</b>: خلصت ${n} من ${K.length}. <a href="#courses">علّم موادك</a>`:!D.size?'كل محطة مستوى. علّم موادك ويمشي بك الطريق.':left?`قطعت ${Math.floor(sum(D)/p.sum*100)}% من الطريق، وباقي لك ${mat(left)}.`:'وصلت آخر الطريق، مبروك التخرج.')};tell();
+ o.querySelectorAll('[data-r]').forEach(b=>{b.onclick=()=>{rs=+b.dataset.r;if(!rs){rt+=180;$('#ray').style.transform=`rotate(${rt}deg)`}tell()};b.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();b.onclick()}}})};
+const draw=()=>{load();const m=$('#m'),x=TEN[v];m.className=x?'x v-'+v:'';m.innerHTML=(p.warn?`<div class="warn w"><b>انتبه:</b> ${clean(p.warn)}</div>`:'')+(x&&v!='ask'?`<div class="sub w">${Object.entries(TEN).map(([k,y])=>`<a href="#${k}" ${k==v?'aria-current="page"':''}>${y[0]}</a>`).join('')}</div>`:'')+say(V[v][1]());if(x&&v!='ask'){const u=$('.sub'),a=u.querySelector('[aria-current]').getBoundingClientRect(),b=u.getBoundingClientRect();u.scrollLeft+=a.left+a.width/2-b.left-b.width/2}V[v][2]?.();$('#had').hidden=v!='term';if(v=='term')road();
+ $$('#nav a').forEach(a=>a.hash=='#'+(TEN[v]&&v!='ask'?'ten':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('#plan').textContent=IX[S.plan].n+(IX[S.plan].br?'، '+IX[S.plan].br:'');
+ $('#src').innerHTML=`المصدر: ${p.url?`<a href="${p.url}" target="_blank" rel="noopener">${clean(p.src)}</a>${p.ext?'':'، من موقع جامعة طيبة'}`:p.src}. ${clean(p.fix)} تأكد إن خطتك هي نفسها، لأن الدفعات تختلف.`;save()};
+$('#nav').innerHTML=NAV.map(k=>`<a href="#${k}">${V[k][0]}</a>`).join('');
+const COLS=[...new Set(Object.values(IX).map(x=>x.col))];
+const picker=()=>{const d=$('#dlg');d.className='wide';d.innerHTML=`<div class="pkt"><h2 tabindex="-1" autofocus>وش تخصصك؟</h2><button class="go alt" id="d3">إغلاق</button></div><div class="pkh"><input id="pq" type="search" autocomplete="off" placeholder="ابحث باسم التخصص أو الكلية أو الفرع" aria-label="ابحث عن تخصصك"><div class="row flt" style="margin-top:10px" role="group" aria-label="الفرع">${['',...BR].map(b=>`<button data-br="${b}" aria-pressed="${b==pbr}">${b||'كل الفروع'}</button>`).join('')}</div></div><div id="pl"></div>`;
+ const list=()=>{const q=$('#pq').value.split(/\s+/).map(nz).filter(Boolean);$('#pl').innerHTML=COLS.map(col=>{const L=Object.entries(IX).filter(([k,x])=>x.col==col&&(!pbr||x.br.includes(pbr))&&q.every(w=>nz(x.n+x.col+x.br).includes(w)));return L.length?`<h3>${col}</h3><ul class="pk">${L.map(([k,x])=>`<li><button data-p="${k}" ${k==S.plan?'aria-current="true"':''} ${x.note=='none'?'disabled':''}>${x.n}<small>${[x.br,x.g,pbr=='ينبع'&&!Y48.has(k)&&!x.note.includes('السابقة')?'مو في دليل قبول ينبع 1448':'',x.note=='none'?'ما لقينا موادها منشورة':x.note].filter(Boolean).join(' · ')}</small></button></li>`).join('')}</ul>`:''}).join('')||'<p>ما لقينا تخصص بهذا الاسم.</p>';
+  $$('[data-p]').forEach(b=>b.onclick=()=>{d.close();go2(b.dataset.p)})};
+ $('#pq').oninput=list;$$('[data-br]').forEach(b=>b.onclick=()=>{pbr=b.dataset.br;$$('[data-br]').forEach(x=>x.setAttribute('aria-pressed',x==b));list();d.scrollTop=0});$('#d3').onclick=()=>d.close();list();if(!d.open)d.showModal();d.scrollTop=0};
+const go2=async k=>{$('#toast').hidden=true;const was=S.plan;
+ if(!P[k]){$('#plan').textContent='نحمّل الخطة…';try{await fetchPlans();if(!P[k])throw 0}catch{$('#plan').textContent=IX[was].n;const e='ما قدرنا نحمّل الخطة، تأكد من اتصالك';if(P[was]){toast(e,()=>go2(k),'حاول مرة ثانية')}else{$('#m').innerHTML=`<section class="band w"><h2>${e}</h2><button class="go" id="rt">حاول مرة ثانية</button></section>`;$('#rt').onclick=()=>go2(k)}return}}
+ S.plan=k;S.set=1;qq='';route()};
+$('#plan').onclick=picker;document.addEventListener('click',e=>{if(e.target.closest('[data-pick]'))picker()});
+const route=()=>{if(!P[S.plan])return;const h=location.hash.slice(1);v=V[h]?h:'term';$('#toast').hidden=true;draw();scrollTo(0,0)};
+addEventListener('hashchange',route);new MutationObserver(()=>v=='term'&&P[S.plan]&&draw()).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!=lw&&P[S.plan]&&/orbit|threads/.test(v))draw();lw=innerWidth});P[S.plan]?route():go2(S.plan);
+}
+</script></body></html>
